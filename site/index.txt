@@ -1,0 +1,1664 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+b:I[68027,[],"default",1]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:T1e03,@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/2c55a0e60120577a-s.0-dom-5bn10r2.woff2)format("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/9c72aa0f40e4eef8-s.1y4-pdgsjb-pw.woff2)format("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/ad66f9afd8947f86-s.3lvt2whj97whp.woff2)format("woff2");unicode-range:U+1F??}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/5476f68d60460930-s.2uwcyprjm3xu3.woff2)format("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/2bbe8d2671613f1f-s.0k62hbripvv8p.woff2)format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/2c55a0e60120577a-s.0-dom-5bn10r2.woff2)format("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/9c72aa0f40e4eef8-s.1y4-pdgsjb-pw.woff2)format("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/ad66f9afd8947f86-s.3lvt2whj97whp.woff2)format("woff2");unicode-range:U+1F??}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/5476f68d60460930-s.2uwcyprjm3xu3.woff2)format("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/2bbe8d2671613f1f-s.0k62hbripvv8p.woff2)format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/2c55a0e60120577a-s.0-dom-5bn10r2.woff2)format("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/9c72aa0f40e4eef8-s.1y4-pdgsjb-pw.woff2)format("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/ad66f9afd8947f86-s.3lvt2whj97whp.woff2)format("woff2");unicode-range:U+1F??}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/5476f68d60460930-s.2uwcyprjm3xu3.woff2)format("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/2bbe8d2671613f1f-s.0k62hbripvv8p.woff2)format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/2c55a0e60120577a-s.0-dom-5bn10r2.woff2)format("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/9c72aa0f40e4eef8-s.1y4-pdgsjb-pw.woff2)format("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/ad66f9afd8947f86-s.3lvt2whj97whp.woff2)format("woff2");unicode-range:U+1F??}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/5476f68d60460930-s.2uwcyprjm3xu3.woff2)format("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/2bbe8d2671613f1f-s.0k62hbripvv8p.woff2)format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Inter Fallback;src:local(Arial);ascent-override:90.44%;descent-override:22.52%;line-gap-override:0.0%;size-adjust:107.12%}.inter_36811439-module__5kM5Va__className{font-family:Inter,Inter Fallback;font-style:normal}.inter_36811439-module__5kM5Va__variable{--font-inter:"Inter", "Inter Fallback"}
+9:X
+0:{"P":null,"c":["","subdominio","doar",""],"q":"","i":false,"f":[[["",{"children":["(doar)",{"children":["subdominio",{"children":["doar",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[[["$","style","0",{"nonce":"$undefined","precedence":"next","href":"/_next/static/chunks/339p_frme0hfv.css","children":"$4"}]],"$L5"]}],{"children":["$L6",{"children":["$L7",{"children":["$L8",{},null,false,null]},null,false,"$9"]},null,false,"$9"]},null,false,null]},null,false,"$9"],"$La",false]],"m":"$undefined","G":["$b",[]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"vlRMtCJ73H95I9MphYBU8"}
+f:I[23359,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+10:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+15:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+c:T944,
+html{line-height:1.15;-webkit-text-size-adjust:100%}
+*,::before,::after{box-sizing:border-box}
+body{margin:0;padding:0;background-color:#fff;color:#333;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-size:1rem;font-weight:400;line-height:1.5;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3,h4,h5,h6{color:inherit;font-family:inherit;font-weight:500;line-height:1.2;margin-block:.5rem 1rem}
+h1{font-size:2.5rem}
+h2{font-size:2rem}
+h3{font-size:1.75rem}
+p{margin-block:0 .9rem}
+a{background-color:transparent;color:#c36;text-decoration:none}
+b,strong{font-weight:bolder}
+img{border-style:none;height:auto;max-width:100%}
+details{display:block}
+summary{display:list-item}
+[hidden],template{display:none}
+label{display:inline-block;line-height:1;vertical-align:middle}
+button,input,optgroup,select,textarea{font-family:inherit;font-size:1rem;line-height:1.5;margin:0}
+input[type=date],input[type=email],input[type=number],input[type=password],input[type=search],input[type=tel],input[type=text],input[type=time],input[type=url],select,textarea{border:1px solid #666;border-radius:3px;padding:.5rem 1rem;transition:all .3s;width:100%}
+button,input{overflow:visible}
+button,select{text-transform:none}
+[type=button],[type=reset],[type=submit],button{-webkit-appearance:button;width:auto}
+[type=button],[type=submit],button{background-color:transparent;border:1px solid #c36;border-radius:3px;color:#c36;display:inline-block;font-size:1rem;font-weight:400;padding:.5rem 1rem;text-align:center;transition:all .3s;-webkit-user-select:none;user-select:none;white-space:nowrap}
+[type=button]:not(:disabled),[type=submit]:not(:disabled),button:not(:disabled){cursor:pointer}
+table{background-color:transparent;border-collapse:collapse;border-spacing:0;font-size:.9em;margin-block-end:15px;width:100%}
+table td,table th{border:1px solid hsla(0,0%,50%,.502);line-height:1.5;padding:15px;vertical-align:top}
+table th{font-weight:700}
+table tbody>tr:nth-child(odd)>td,table tbody>tr:nth-child(odd)>th{background-color:hsla(0,0%,50%,.071)}
+dd,dl,dt,li,ol,ul{background:transparent;border:0;font-size:100%;margin-block:0;outline:0;vertical-align:baseline}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+5:["$","html",null,{"lang":"pt-BR","className":"inter_36811439-module__5kM5Va__variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var r=document.documentElement;r.setAttribute('data-cp-carregando','1');setTimeout(function(){r.removeAttribute('data-cp-carregando');},6000);})();"}}],["$","style",null,{"id":"cp-carregando","dangerouslySetInnerHTML":{"__html":"\n[data-cp-carregando] .cj-page main > :not(.cj-hero),\n[data-cp-carregando] .cj-page main ~ *,\n[data-cp-carregando] .cj-hero-ctas,\n[data-cp-carregando] .cj-fixos { display: none !important; }\n"}}],["$","link",null,{"rel":"preconnect","href":"https://track.lusapayments.com","crossOrigin":"anonymous"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.__LJ_GOOGLE__={\"gtm\":\"GTM-K54QP4VP\",\"ads\":\"AW-18517595357\",\"rotuloDoacao\":\"\",\"rotuloCheckout\":\"4JYjCIbTu6MdEN2p8P1E\",\"tetoCents\":500000};"}}],["$","style",null,{"id":"base","dangerouslySetInnerHTML":{"__html":"$c"}}]]}],"$Ld"]}]
+6:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+7:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":[["$Le",["$","$Lf",null,{"variante":"doar"}]],[["$","script","script-0",{"src":"/_next/static/chunks/2of23_nd2tj3z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3bs5cu_fwuzw4.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}]
+a:["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","div",null,{"hidden":true,"children":["$","$L15",null,{"children":["$","$11",null,{"name":"Next.Metadata","children":"$L16"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+9:C
+d:["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+17:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+12:null
+16:[["$","title","0",{"children":"Lar de Animais – Estrela do Mar"}],["$","meta","1",{"name":"description","content":"Ajude o Lar de Animais Estrela do Mar, em Santa Luzia (MG): sua doação via Pix, única ou mensal, vira ração, tratamento e abrigo para cães e gatos resgatados."}],["$","meta","2",{"name":"robots","content":"max-image-preview:large"}],["$","link","3",{"rel":"canonical","href":"https://doar.larestreladomar.org/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, date=no, address=no, email=no"}],["$","link","5",{"rel":"icon","href":"/icon.png","sizes":"192x192","type":"image/png"}],["$","link","6",{"rel":"apple-touch-icon","href":"/apple-icon.png","sizes":"180x180","type":"image/png"}],["$","$L17","7",{}]]
+18:I[51342,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"PainelProvider"]
+19:T30ff,
+  :root {
+    --ln-pri-900: #9B1B2D;
+    --ln-pri-800: #B52030;
+    --ln-pri-700: #BF0521;
+    --ln-pri-500: #CC2030;
+    --ln-pri-300: #F0C8CC;
+    --ln-pri-100: #FDF0F1;
+    --ln-gold-500: #F3B639;
+    --ln-gold-600: #E0A020;
+    --ln-green-500: #18B85B;
+    --ln-green-100: #EFFCF4;
+    --ln-err-500: #E84A4A;
+    --ln-err-100: #FFF1F1;
+    --ln-text: #0D0D0D;
+    --ln-muted: #6B6B6B;
+    --ln-border: #E2E2E2;
+    --ln-bg: #ffffff;
+    --ln-surface: #FFFFFF;
+    --ln-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    --ln-radius-xl: 8px;
+    --ln-radius-lg: 6px;
+    --ln-radius-md: 5px;
+    --ln-max: 650px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--ln-bg);
+    color: var(--ln-text);
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+
+  body.hu-menu-open, body.ln-lock-scroll { overflow: hidden; }
+
+  .ln-section {
+    width: 100%;
+    margin: 0;
+    font-family: var(--font-inter), "Inter", sans-serif;
+    color: var(--ln-text);
+  }
+
+  /* Full-width - sem card */
+  .ln-card {
+    width: 100%;
+    margin: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  .ln-card-inner {
+    max-width: var(--ln-max);
+    margin: 0 auto;
+    padding: 36px 20px;
+  }
+
+  .ln-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 14px;
+    background: rgba(191,5,33,0.07);
+    color: var(--ln-pri-700);
+    border: 1px solid rgba(191,5,33,0.15);
+    border-radius: 999px;
+    font-size: 11px; font-weight: 800;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+  .ln-kicker::before {
+    content: ""; width: 7px; height: 7px; border-radius: 999px;
+    background: var(--ln-gold-500);
+    box-shadow: 0 0 0 3px rgba(243,182,57,0.15);
+  }
+
+  .ln-display {
+    margin: 12px 0 0;
+    font-family: var(--font-inter), "Inter", sans-serif;
+    font-size: clamp(1.9rem, 5.5vw, 3rem);
+    font-weight: 900;
+    line-height: 1.06; color: var(--ln-pri-900); letter-spacing: -0.02em;
+  }
+
+  /* Título de seção - sem caixa de ícone */
+  .ln-section-title {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 20px;
+  }
+  .ln-section-icon {
+    width: 28px; height: 28px;
+    background: transparent !important;
+    border-radius: 0 !important;
+    display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  }
+  .ln-section-icon svg { width: 22px; height: 22px; }
+  .ln-section-title span {
+    font-family: var(--font-inter), "Inter", sans-serif;
+    font-size: 1.55rem; line-height: 1.1; color: #0D0D0D; font-weight: 900;
+    letter-spacing: -0.02em;
+  }
+
+  .ln-copy { color: var(--ln-text); font-size: 0.97rem; line-height: 1.75; font-family: var(--font-inter), "Inter", sans-serif; }
+  .ln-copy p { margin: 0; }
+  .ln-copy p + p { margin-top: 12px; }
+  .ln-copy strong { color: var(--ln-pri-900); }
+
+  .ln-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+
+  .ln-btn-primary, .ln-btn-secondary, .ln-doc-button {
+    width: 100%; min-height: 54px; border: 0; border-radius: 6px;
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 10px; padding: 14px 18px; text-decoration: none; box-sizing: border-box;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+  .ln-btn-primary {
+    background: var(--ln-gold-500); color: #2c1a0a;
+    font-size: 1rem; font-weight: 800; letter-spacing: 0.02em; text-transform: uppercase;
+    animation: lnGlow 1.45s ease-in-out infinite;
+  }
+  .ln-btn-primary:hover { background: var(--ln-gold-600); transform: translateY(-2px); }
+  .ln-btn-primary svg { width: 20px; height: 20px; fill: #4a1a00; flex: 0 0 auto; }
+
+  .ln-btn-secondary, .ln-doc-button {
+    background: #FFFFFF; border: 1.5px solid var(--ln-border);
+    color: var(--ln-pri-700); font-size: 0.95rem; font-weight: 700;
+  }
+  .ln-btn-secondary:hover, .ln-doc-button:hover {
+    border-color: rgba(191,5,33,0.3); background: var(--ln-pri-100); transform: translateY(-2px);
+  }
+
+  .ln-chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .ln-chip {
+    display: inline-flex; align-items: center; gap: 7px;
+    min-height: 34px; padding: 6px 10px;
+    background: #F0F0F0; border: 1px solid rgba(220,220,220,0.95);
+    border-radius: 4px; color: #1A1A1A; font-size: 0.78rem; font-weight: 700;
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+  .ln-chip svg { width: 14px; height: 14px; flex: 0 0 auto; }
+
+  .ln-grid-2, .ln-grid-3 { display: grid; gap: 14px; }
+  .ln-grid-2 { grid-template-columns: 1fr; }
+  .ln-grid-3 { grid-template-columns: 1fr; }
+
+  .ln-mini-note { margin-top: 12px; color: var(--ln-muted); font-size: 0.86rem; line-height: 1.6; font-family: var(--font-inter), "Inter", sans-serif; }
+
+  .ln-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(220,220,220,1), transparent);
+    margin: 20px 0;
+  }
+
+  .ln-progress {
+    width: 100%; height: 10px; background: #EBEBEB; border-radius: 999px; overflow: hidden;
+  }
+  .ln-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--ln-pri-900) 0%, var(--ln-pri-700) 58%, var(--ln-pri-500) 100%);
+    border-radius: 999px; position: relative; overflow: hidden;
+  }
+  .ln-progress-fill::after {
+    content: ""; position: absolute; inset: 0; left: -45%; width: 40%;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.2) 25%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0.2) 75%, transparent 100%);
+    animation: lnProgressLight 2.2s ease-in-out infinite;
+  }
+
+  .ln-progress-meta {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 14px; margin-top: 12px; color: var(--ln-muted);
+    font-size: 0.84rem; font-weight: 700; flex-wrap: wrap;
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+  .ln-progress-live {
+    display: inline-flex; align-items: center; gap: 8px; color: var(--ln-pri-700);
+  }
+  .ln-progress-live::before {
+    content: ""; width: 8px; height: 8px; background: var(--ln-pri-500);
+    border-radius: 999px; animation: lnBlink 1s ease-in-out infinite;
+  }
+
+  .ln-support-card, .ln-cost-card, .ln-quote-card,
+  .ln-timeline-card, .ln-donor-card, .ln-doc-card, .ln-legal-item {
+    background: #FFFFFF; border: 1px solid rgba(220,220,220,0.95);
+    border-radius: var(--ln-radius-lg); box-shadow: var(--ln-shadow);
+  }
+
+  .ln-section-anchor { scroll-margin-top: 70px; }
+
+  @keyframes lnGlow {
+    0%, 100% { box-shadow: 0 0 6px 0 rgba(247,185,54,0.30); }
+    50%       { box-shadow: 0 0 13px 1px rgba(247,185,54,0.80); }
+  }
+  @keyframes lnProgressLight {
+    0% { left: -45%; } 100% { left: 115%; }
+  }
+  @keyframes lnBlink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: 0.4; transform: scale(1.35); }
+  }
+
+  /* ── MENU ── */
+  #lnHeader { position: sticky; top: 0; z-index: 80; margin-bottom: 0; height: 0; overflow: visible; }
+  #lnMenuRoot { background: transparent; }
+
+  .ln-header-wrap {
+    position: fixed; top: 0; left: 0; right: 0;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid rgba(220,220,220,0.96);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    z-index: 95;
+  }
+
+  .ln-header {
+    max-width: var(--ln-max);
+    width: 100%; height: 66px; padding: 0 20px; margin: 0 auto;
+    position: relative; display: flex; align-items: center;
+    justify-content: space-between; gap: 12px;
+  }
+
+
+  .ln-header-left, .ln-header-right {
+    display: flex; align-items: center; gap: 10px; min-width: 0;
+  }
+  .ln-header-left  { flex: 0 0 auto; width: 50px; }
+  .ln-header-right { flex: 0 0 auto; justify-content: flex-end; }
+
+  .ln-menu-btn, .ln-menu-close {
+    width: 42px; height: 42px; border: 0; background: transparent;
+    border-radius: 999px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; padding: 0;
+    transition: background 0.2s;
+  }
+  @media (hover: hover) {
+    .ln-menu-btn:hover { background: #ffffff; }
+  }
+  .ln-menu-btn span,
+  .ln-menu-btn span::before,
+  .ln-menu-btn span::after {
+    width: 24px; height: 2.5px; border-radius: 999px;
+    background: var(--ln-pri-900); display: block; position: relative; content: "";
+  }
+  .ln-menu-btn span::before { position: absolute; top: -8px; left: 0; }
+  .ln-menu-btn span::after  { position: absolute; top:  8px; left: 0; }
+
+  .ln-header-logo {
+    position: absolute; left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 8px; padding: 6px 0; text-decoration: none;
+  }
+  .cp-logo-icon {
+    width: 30px; height: 30px; border-radius: 6px;
+    background: var(--ln-pri-900);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .cp-logo-icon svg { width: 17px; height: 17px; fill: white; }
+  .cp-logo-name {
+    font-family: var(--font-inter), "Inter", sans-serif;
+    font-size: 1.05rem; line-height: 1; color: var(--ln-pri-900);
+    white-space: nowrap; font-weight: 800;
+  }
+  .cp-logo-name em { font-style: normal; color: var(--ln-gold-500); }
+
+  .ln-share-pill {
+    width: 46px; height: 46px; border: 0; border-radius: 999px;
+    background: transparent; color: var(--ln-pri-700);
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: background 0.2s;
+  }
+  .ln-share-pill:hover { background: rgba(191,5,33,0.07); }
+  .ln-share-pill svg { width: 24px; height: 24px; }
+
+  .ln-menu-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.52); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.28s ease, visibility 0.28s ease; z-index: 98;
+  }
+
+  .ln-menu-panel {
+    position: fixed; top: 0; left: 0;
+    width: min(360px, 90vw); height: 100vh; height: 100dvh;
+    background: #FFFFFF; transform: translateX(-105%);
+    transition: transform 0.3s ease; z-index: 99;
+    display: flex; flex-direction: column;
+    box-shadow: 10px 0 40px rgba(0,0,0,0.12);
+  }
+  .ln-menu-open .ln-menu-overlay { opacity: 1; visibility: visible; }
+  .ln-menu-open .ln-menu-panel   { transform: translateX(0); }
+
+  .ln-menu-top {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 22px 20px 16px;
+  }
+  .ln-menu-top .cp-logo-name-panel {
+    font-family: var(--font-inter), "Inter", sans-serif;
+    font-size: 1.2rem; color: var(--ln-pri-900); font-weight: 800;
+  }
+  .ln-menu-top .cp-logo-name-panel em { font-style: normal; color: var(--ln-pri-900); }
+
+  .ln-menu-close {
+    background: #F2F2F2; color: #555; font-size: 28px; line-height: 1;
+  }
+
+  .ln-menu-links { padding: 10px 20px 22px; overflow-y: auto; flex: 1; }
+  .ln-menu-links ul { list-style: none; margin: 0; padding: 0; }
+  .ln-menu-links li + li { margin-top: 4px; }
+  .ln-menu-links a {
+    display: flex; align-items: center; gap: 14px;
+    min-height: 52px; padding: 10px 0;
+    color: var(--ln-text); text-decoration: none;
+    font-size: 1rem; font-weight: 700;
+    font-family: var(--font-inter), "Inter", sans-serif; border-bottom: 1px solid #F0F0F0;
+  }
+  .ln-menu-links a:hover { color: var(--ln-pri-700); }
+  .ln-menu-links svg { width: 20px; height: 20px; flex: 0 0 auto; color: var(--ln-pri-500); }
+
+  .ln-menu-footer {
+    padding: 16px 20px 22px; border-top: 1px solid var(--ln-border);
+    color: var(--ln-muted); font-size: 0.84rem; line-height: 1.5;
+    font-family: var(--font-inter), "Inter", sans-serif;
+  }
+  .ln-menu-footer strong { color: var(--ln-pri-900); }
+
+  @media (min-width: 768px) {
+    .ln-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ln-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .ln-actions { flex-direction: row; }
+    .ln-actions > * { flex: 1 1 0; }
+    .ln-card-inner { padding: 44px 20px; }
+  }
+  .ln-header-logo { padding: 0; }
+  .ln-header-logo img { height: 56px; }
+
+  @media (max-width: 767px) {
+    #lnHeader { height: auto; overflow: hidden; }
+    .ln-header-wrap { position: sticky; top: 0; }
+    .ln-header { height: 60px; padding: 0 14px; }
+    .ln-share-pill { width: 41px; height: 41px; padding: 0; min-height: unset; }
+    .ln-share-pill svg { width: 23px; height: 23px; }
+    .ln-header-left { width: 44px; }
+    .ln-card-inner { padding: 28px 16px; }
+    .ln-header-logo img { height: 50px; }
+  }
+e:["$","$L18",null,{"inicial":{"contato":{"whatsappDisplay":"(31) 98877-6655","whatsappHref":"https://api.whatsapp.com/send/?phone=5531988776655&text=Tenho+uma+d%C3%BAvida+sobre+a+campanha+do+Lar+de+Animais+Estrela+Darc","instagramUrl":"https://www.instagram.com/larestreladomar_","instagramHandle":"@larestreladomar_","facebookUrl":"https://facebook.com/larestreladomar","email":"contato@redeamigoanimal.org"},"gateway":"infopago","gatewayMensal":"infopago"},"url":"/_external/track.lusapayments.com/api/ic/estrela-do-mar","children":[[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],"$L1b","$L1c","$L1d","$L1e"]}]
+1f:I[8059,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+29:I[14421,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+2a:I[69353,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+1a:["$","$L1f",null,{"mensal":false}]
+20:T8c1f,
+:root {
+  --cj-font: var(--font-inter), "Inter", system-ui, sans-serif;
+  --cj-ink-900: #282523;
+  --cj-ink-600: #56504b;
+  --cj-ink-300: #b9b2ac;
+  --cj-surface: #ffffff;
+  --cj-surface-alt: #faf7f4;
+  --cj-action: #bf0521;
+  --cj-action-hover: #99041a;
+  --cj-donate: #187942;
+  --cj-donate-hover: #146b3a;
+  --cj-donate-text: #146b3a;
+  --cj-warning: #c8760a;
+  --cj-progress: #e8a33d;
+  --cj-night: #0b0a09;
+  /* A shadow do Tailwind v4, que é o que a classe shadow do Caio desenha. */
+  --cj-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --cj-r-sm: 8px;
+  --cj-r-md: 16px;
+
+  --fs10: clamp(0.594rem, 0.581rem + 0.054vw, 0.625rem);
+  --fs11: clamp(0.625rem, 0.613rem + 0.054vw, 0.656rem);
+  --fs12: clamp(0.688rem, 0.675rem + 0.054vw, 0.719rem);
+  --fs13: clamp(0.719rem, 0.694rem + 0.109vw, 0.781rem);
+  --fs14: clamp(0.781rem, 0.757rem + 0.109vw, 0.844rem);
+  --fs15: clamp(0.813rem, 0.782rem + 0.136vw, 0.891rem);
+  --fs16: clamp(0.875rem, 0.851rem + 0.109vw, 0.938rem);
+  --cj-h2: clamp(1.279rem, 0.977rem + 1.209vw, 1.976rem);
+  --cj-py: clamp(2.5rem, 6vh, 4.5rem);
+
+  /* A coluna do topo: manchete, vídeo e botões na mesma largura. Encolhe com
+     a altura da janela para a dobra caber numa tela. */
+  --cj-header-h: 60px;
+  /* A altura real da barra do menu, a mesma do Caio (--header-h): 72px, e
+     77px a partir de 1024px. É ela que entra na conta da coluna do topo e no
+     recuo das âncoras. */
+  --cj-barra-h: 72px;
+  --cj-hero-reserva: 17rem;
+  --cj-hero-col: min(100%, clamp(470px, calc((100svh - var(--cj-barra-h) - var(--cj-hero-reserva)) * 1.28), 594px));
+}
+@media (min-width: 768px) { :root { --cj-header-h: 66px; } }
+@media (min-width: 1024px) { :root { --cj-barra-h: 77px; } }
+@media (min-height: 820px) { :root { --cj-hero-reserva: 22rem; } }
+
+body { font-family: var(--cj-font); }
+
+/* ── base ─────────────────────────────────────────────────────────── */
+.cj {
+  font-family: var(--cj-font);
+  color: var(--cj-ink-900);
+  font-size: clamp(0.938rem, 0.913rem + 0.109vw, 1rem);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.cj *, .cj *::before, .cj *::after { box-sizing: border-box; }
+.cj h1, .cj h2, .cj h3 { margin: 0; font-family: var(--cj-font); color: inherit; text-wrap: balance; }
+.cj p { margin: 0; text-wrap: pretty; }
+.cj ul, .cj ol { margin: 0; padding: 0; list-style: none; }
+.cj a, .cj a:hover, .cj a:active { color: inherit; text-decoration: none; }
+.cj blockquote { margin: 0; }
+.cj address { font-style: normal; }
+.cj img { max-width: none; }
+.cj svg { flex-shrink: 0; }
+.cj :where(a, button, summary):focus-visible { outline: 3px solid var(--cj-action); outline-offset: 2px; border-radius: 2px; }
+.cj [id] { scroll-margin-top: calc(var(--cj-barra-h) + 12px); }
+.cj-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* O container do Elementor separa os filhos com 20px; a página começa colada
+   no menu. No desktop o menu é fixo (fora do fluxo), então o topo desce a
+   altura dele. */
+.cj-page { width: 100%; }
+@media (min-width: 768px) { .cj-page { padding-top: var(--cj-header-h); } }
+
+.cj-container { width: 100%; max-width: 660px; margin-inline: auto; padding-inline: 20px; }
+@media (min-width: 768px) { .cj-container { padding-inline: 32px; } }
+/* O container-narrow do Caio (1040px), que o "Quem é" usa: a coluna de dentro
+   (cj-historia) é que limita a 760px, e as fotos e o texto a 640px. */
+.cj-container.cj-container-largo { max-width: 1040px; }
+
+.cj-section { position: relative; padding-block: var(--cj-py); background: var(--cj-surface); }
+.cj-alt { background: var(--cj-surface-alt); }
+.cj-stack { display: flex; flex-direction: column; gap: 20px; }
+
+/* Cabeça de seção: sobretítulo vermelho + título. */
+.cj-head { display: flex; flex-direction: column; gap: 12px; }
+.cj-head.is-center { align-items: center; text-align: center; }
+.cj-head-row { display: flex; align-items: center; gap: 12px; }
+.cj-head-titles { display: flex; flex-direction: column; gap: 4px; }
+.cj-head.is-center .cj-head-titles { align-items: center; }
+.cj-head-icon {
+  display: flex; width: 44px; height: 44px; align-items: center; justify-content: center;
+  border-radius: var(--cj-r-sm); background: rgba(191, 5, 33, 0.12); color: var(--cj-action);
+}
+.cj-eyebrow { font-size: var(--fs13); font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--cj-action); }
+.cj-rule::after { content: ""; display: block; width: 48px; height: 3px; margin: 12px auto 0; border-radius: 999px; background: var(--cj-action); }
+.cj-h2 { font-size: var(--cj-h2); font-weight: 800; line-height: 1.15; color: var(--cj-ink-900); }
+.cj-lead { max-width: 62ch; font-size: var(--fs16); line-height: 1.6; color: var(--cj-ink-600); }
+.cj-head.is-center .cj-lead { margin-inline: auto; }
+
+.cj-seal {
+  display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px;
+  font-size: var(--fs12); font-weight: 600; color: var(--cj-ink-600); text-align: center;
+}
+.cj-seal svg { color: var(--cj-donate); }
+
+/* ── botões ───────────────────────────────────────────────────────── */
+.cj .cj-btn, .cj .cj-btn:hover, .cj .cj-btn:focus {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  margin: 0; padding: 0 20px; border: 0; border-radius: 999px;
+  font-family: var(--cj-font); font-weight: 800; line-height: 1.6; text-transform: uppercase;
+  letter-spacing: 0.03em; white-space: nowrap; text-decoration: none; cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s, filter 0.2s;
+}
+.cj .cj-btn-donate, .cj .cj-btn-donate:focus { background: var(--cj-donate); color: #fff; }
+.cj .cj-btn-donate:hover { background: var(--cj-donate-hover); color: #fff; }
+.cj .cj-btn-action, .cj .cj-btn-action:focus { background: var(--cj-action); color: #fff; box-shadow: 0 10px 30px -10px rgba(191, 5, 33, 0.5); }
+.cj .cj-btn-action:hover { background: var(--cj-action-hover); color: #fff; }
+.cj .cj-btn-action { --onda-base: 0 10px 30px -10px rgba(191, 5, 33, 0.5); }
+
+/* A "onda" dos botões de doação mensal: o halo que pulsava em volta do
+   Continuar do modal antigo (dformContinueGlow, 1,45 s), na cor de cada botão
+   (--onda-cor, em RGB) e somado à sombra que o botão já tem (--onda-base).
+   Vale para o topo, o fechamento e a barra fixa (classe cj-onda). O menu tem a
+   própria cópia (components/campanha/Menu.jsx), porque também sai nas páginas
+   legais, onde esta folha não carrega. */
+@keyframes cj-onda {
+  0%, 100% { box-shadow: var(--onda-base, 0 0 #0000), 0 0 6px 0 rgb(var(--onda-cor, 191 5 33) / 0.3); }
+  50% { box-shadow: var(--onda-base, 0 0 #0000), 0 0 13px 1px rgb(var(--onda-cor, 191 5 33) / 0.8); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cj-onda { animation: cj-onda 1.45s ease-in-out infinite; }
+}
+.cj .cj-btn-outline, .cj .cj-btn-outline:focus { background: var(--cj-surface); color: var(--cj-ink-900); border: 1px solid rgba(40, 37, 35, 0.15); }
+.cj .cj-btn-outline:hover { background: rgba(40, 37, 35, 0.05); color: var(--cj-ink-900); }
+.cj .cj-btn-outline.is-copiado { border-color: var(--cj-donate); background: rgba(24, 121, 66, 0.1); color: var(--cj-donate-text); }
+.cj .cj-btn-outline-donate, .cj .cj-btn-outline-donate:focus { background: var(--cj-surface); color: var(--cj-donate); border: 2px solid var(--cj-donate); }
+.cj .cj-btn-outline-donate:hover { background: var(--cj-donate); color: #fff; }
+
+/* ── 02 topo ──────────────────────────────────────────────────────── */
+.cj-hero {
+  position: relative; display: flex; flex-direction: column; align-items: center; overflow: hidden;
+  background: var(--cj-surface-alt);
+  padding: clamp(0.75rem, 2vh, 1.5rem) 0 clamp(1.5rem, 4vh, 3rem);
+}
+.cj-hero-inner {
+  position: relative; display: flex; width: 100%; max-width: 860px; flex-direction: column; align-items: center;
+  gap: clamp(0.5rem, 1.4vh, 1rem); margin-inline: auto;
+  padding: clamp(0.375rem, 1vh, 0.75rem) 20px clamp(0.75rem, 2vh, 1.5rem); text-align: center;
+}
+@media (min-width: 768px) { .cj-hero-inner { padding-inline: 32px; } }
+.cj-hero-head { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.cj-hero h1 {
+  width: 100%; font-size: clamp(1.279rem, 0.883rem + 1.256vw + 0.465vh, 2.232rem);
+  font-weight: 800; line-height: 1.12; color: var(--cj-ink-900);
+}
+.cj-hero h1 span { display: block; }
+.cj-hero h1 .is-accent { color: var(--cj-action); }
+.cj-hero-lead { display: none; max-width: 46ch; font-size: clamp(0.814rem, 1.488vh, 0.93rem); line-height: 1.5; color: var(--cj-ink-600); }
+.cj-hero-video { width: 100%; max-width: var(--cj-hero-col); margin-inline: auto; }
+.cj-hero-ctas { display: flex; width: 100%; flex-direction: column; align-items: center; gap: clamp(0.5rem, 1.2vh, 0.75rem); margin-top: 8px; }
+.cj-hero-btns { display: flex; width: 100%; max-width: var(--cj-hero-col); flex-direction: column; align-items: stretch; gap: clamp(0.5rem, 1.2vh, 0.75rem); }
+@media (min-width: 640px) { .cj-hero-btns { flex-direction: row; } }
+.cj .cj-hero-btns .cj-btn { flex: 1; min-height: clamp(2.875rem, 5.2vh, 3.25rem); font-size: clamp(0.814rem, 1.302vh, 0.872rem); }
+.cj .cj-hero-btns .cj-btn-donate { box-shadow: 0 10px 30px -8px rgba(27, 138, 75, 0.55); }
+.cj-hero-selo { display: none; align-items: center; gap: 6px; margin-top: 5px; font-size: var(--fs13); font-weight: 600; color: var(--cj-ink-600); }
+.cj-hero-selo svg { color: var(--cj-donate); }
+/* Em tela baixa somem, como no Caio: primeiro o selo (abaixo de 800px de
+   janela), depois a linha de apoio (abaixo de 820px) - o espaço vai para o vídeo. */
+@media (min-height: 800px) { .cj-hero-selo { display: inline-flex; } }
+@media (min-height: 820px) { .cj-hero-lead { display: block; } }
+
+/* Patinhas do fundo do topo - um passo acende, fica e apaga. */
+.cj-paw-trails { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.cj-paw-rastro { position: absolute; inset: 0; }
+.cj-so-desktop { display: none; }
+@media (min-width: 768px) { .cj-so-desktop { display: block; } }
+@keyframes cj-paw-step {
+  0%, 100% { opacity: 0; transform: scale(0.8); }
+  2% { opacity: 1; transform: scale(1); }
+  16% { opacity: 1; transform: scale(1); }
+  23% { opacity: 0; transform: scale(1); }
+}
+.cj-paw-step {
+  position: absolute; display: block; opacity: 0; color: var(--cj-action);
+  animation: cj-paw-step var(--paw-cycle, 9s) linear infinite;
+}
+.cj-paw-step svg { display: block; }
+.cj-paw-step.is-parada { animation: none; opacity: 1; }
+.cj-paw-trails[data-fora] .cj-paw-step { animation-play-state: paused; }
+
+/* ── 03 prova ─────────────────────────────────────────────────────── */
+.cj-prova { padding-block: 24px; background: var(--cj-surface); border-block: 1px solid rgba(40, 37, 35, 0.1); }
+.cj-prova .cj-container { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.cj-prova-titulo { font-size: var(--fs15); font-weight: 800; color: var(--cj-ink-900); }
+.cj-prova ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+.cj-prova li { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs13); font-weight: 600; color: var(--cj-ink-600); }
+.cj-prova li svg { color: var(--cj-donate); }
+
+/* ── 04 quem é / 06 abrigo ────────────────────────────────────────── */
+.cj-historia { display: flex; max-width: 760px; margin-inline: auto; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+.cj-historia .cj-h2 { max-width: 24ch; font-size: clamp(1.279rem, 0.977rem + 1.209vw, 1.86rem); line-height: 1.2; }
+.cj-historia-texto { display: flex; width: 100%; max-width: 640px; flex-direction: column; gap: 12px; }
+.cj-historia-texto p { font-size: var(--fs16); line-height: 1.65; color: var(--cj-ink-600); }
+.cj-historia-texto strong { font-weight: 600; color: var(--cj-action); }
+.cj-citacao {
+  width: 100%; max-width: 640px; padding: 16px; border-left: 4px solid var(--cj-action); border-radius: var(--cj-r-md);
+  background: rgba(191, 5, 33, 0.06); text-align: left; font-size: var(--fs15); font-weight: 600; line-height: 1.6; color: var(--cj-ink-900);
+}
+@media (min-width: 640px) { .cj-citacao { padding: 20px; } }
+
+.cj-slides {
+  position: relative; width: 100%; max-width: 640px; aspect-ratio: 4 / 3; overflow: hidden;
+  border: 1px solid rgba(40, 37, 35, 0.1); border-radius: var(--cj-r-md); background: var(--cj-surface-alt);
+  box-shadow: var(--cj-shadow); touch-action: pan-y; user-select: none;
+}
+.cj .cj-slide {
+  position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover;
+  opacity: 0; pointer-events: none; transition: opacity 0.4s;
+}
+.cj .cj-slide.is-saindo { z-index: 1; opacity: 1; }
+.cj .cj-slide.is-atual { z-index: 2; opacity: 1; pointer-events: auto; }
+.cj .cj-slide-seta, .cj .cj-slide-seta:hover, .cj .cj-slide-seta:focus {
+  position: absolute; top: 50%; z-index: 3; display: flex; width: 34px; height: 34px; align-items: center; justify-content: center;
+  padding: 0; border: 0; border-radius: 999px; background: rgba(255, 255, 255, 0.9); color: var(--cj-ink-900);
+  box-shadow: var(--cj-shadow); transform: translateY(-50%); backdrop-filter: blur(4px);
+}
+.cj .cj-slide-seta:hover { background: #fff; }
+.cj .cj-slide-seta.is-prev { left: 8px; }
+.cj .cj-slide-seta.is-next { right: 8px; }
+.cj-slide-pontos {
+  position: absolute; inset-inline: 0; bottom: 0; z-index: 3; display: flex; align-items: flex-end; justify-content: center; gap: 6px;
+  padding: 24px 0 8px; background: linear-gradient(to top, rgba(11, 10, 9, 0.45), transparent);
+}
+.cj .cj-slide-pontos button, .cj .cj-slide-pontos button:hover, .cj .cj-slide-pontos button:focus {
+  display: flex; width: 16px; height: 24px; align-items: center; justify-content: center; padding: 0; border: 0; background: transparent;
+}
+.cj-slide-pontos span { display: block; width: 6px; height: 6px; border-radius: 999px; background: #fff; opacity: 0.55; transition: width 0.2s, opacity 0.2s; }
+.cj-slide-pontos span.is-ativo { width: 16px; opacity: 1; }
+
+/* ── 05 pix direto ────────────────────────────────────────────────── */
+.cj-pix { padding-block: var(--cj-py); background: var(--cj-donate); color: #fff; }
+.cj-pix-head { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.cj-pix-head .cj-eyebrow { display: flex; align-items: center; gap: 8px; color: rgba(255, 255, 255, 0.9); }
+.cj-pix-head .cj-h2 { color: #fff; }
+.cj-pix-head p:last-child { max-width: 54ch; font-size: var(--fs15); line-height: 1.6; color: rgba(255, 255, 255, 0.9); }
+.cj-pix-card { display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: var(--cj-r-md); background: #fff; box-shadow: var(--cj-shadow); }
+@media (min-width: 640px) { .cj-pix-card { padding: 20px; } }
+.cj-pix-chave { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+@media (min-width: 640px) { .cj-pix-chave { align-items: flex-start; text-align: left; } }
+.cj-pix-chave .is-rotulo { font-size: var(--fs12); font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--cj-ink-600); }
+.cj-pix-chave .is-chave { word-break: break-all; font-size: clamp(0.93rem, 0.837rem + 0.465vw, 1.163rem); font-weight: 800; color: var(--cj-ink-900); }
+.cj-pix-chave .is-recebedor { font-size: var(--fs13); color: var(--cj-ink-600); }
+.cj-pix-chave .is-recebedor strong { font-weight: 600; color: var(--cj-ink-900); }
+.cj .cj-pix-card .cj-btn { width: 100%; min-height: 52px; padding-inline: 24px; font-size: var(--fs15); }
+.cj .cj-pix-card .cj-btn.is-copiado { background: var(--cj-donate-hover); }
+.cj-pix-passos { display: flex; flex-direction: column; gap: 12px; }
+.cj-pix-passos li { display: flex; align-items: flex-start; gap: 12px; text-align: left; }
+.cj-pix-passos li > span {
+  display: flex; width: 28px; height: 28px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.2); font-size: var(--fs13); font-weight: 800; color: #fff;
+}
+.cj-pix-passos p { padding-top: 2px; font-size: var(--fs14); line-height: 1.5; color: rgba(255, 255, 255, 0.9); }
+@media (min-width: 640px) { .cj-pix-passos p { font-size: var(--fs15); } }
+
+/* ── 07 como ajudar ───────────────────────────────────────────────── */
+.cj-doar { overflow: hidden; }
+.cj-doar-fundo { position: absolute; inset: 0; }
+.cj .cj-doar-fundo img { width: 100%; height: 100%; object-fit: cover; }
+.cj-doar-fundo::after { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, 0.92); }
+.cj-doar .cj-container { position: relative; display: flex; flex-direction: column; gap: clamp(1.5rem, 4vh, 2.25rem); }
+.cj-compara { display: grid; gap: 16px; }
+@media (min-width: 640px) { .cj-compara { grid-template-columns: 1fr 1fr; } }
+.cj-compara-card {
+  display: flex; height: 100%; flex-direction: column; gap: 12px; padding: 16px; border-radius: var(--cj-r-md);
+  border: 1px solid rgba(40, 37, 35, 0.08); background: rgba(40, 37, 35, 0.03);
+}
+.cj-compara-card.is-com { border-color: rgba(24, 121, 66, 0.25); background: rgba(24, 121, 66, 0.07); }
+.cj-compara-card h3 { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: var(--fs14); font-weight: 800; line-height: 1.6; color: var(--cj-ink-900); }
+.cj-compara-card h3 > span { display: flex; width: 26px; height: 26px; align-items: center; justify-content: center; border-radius: 999px; background: var(--cj-action); color: #fff; }
+.cj-compara-card.is-com h3 > span { background: var(--cj-donate); }
+.cj-compara-card ul { display: flex; flex-direction: column; gap: 8px; }
+.cj-compara-card li { display: flex; justify-content: center; gap: 8px; text-align: center; font-size: var(--fs14); line-height: 1.5; color: var(--cj-ink-600); }
+.cj-compara-card li::before { content: ""; display: none; width: 6px; height: 6px; flex-shrink: 0; margin-top: 7px; border-radius: 999px; background: rgba(191, 5, 33, 0.6); }
+.cj-compara-card.is-com li::before { background: rgba(24, 121, 66, 0.7); }
+@media (min-width: 640px) {
+  .cj-compara-card h3 { justify-content: flex-start; }
+  .cj-compara-card li { justify-content: flex-start; text-align: left; }
+  .cj-compara-card li::before { display: block; }
+}
+.cj-doar-fecho { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+.cj-doar-fecho > p:first-child { max-width: 62ch; font-size: var(--fs15); font-weight: 600; line-height: 1.6; color: var(--cj-ink-900); }
+.cj .cj-doar-fecho .cj-btn {
+  width: 100%; min-height: 60px; gap: 10px; font-size: clamp(0.93rem, 0.883rem + 0.279vw, 1.046rem);
+  box-shadow: 0 12px 34px -10px rgba(27, 138, 75, 0.6);
+}
+
+/* ── 08 como funciona ─────────────────────────────────────────────── */
+.cj-funciona .cj-container { display: flex; flex-direction: column; gap: clamp(1.25rem, 3.5vh, 2rem); }
+.cj-funciona .cj-head { gap: 8px; }
+.cj .cj-pilula {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 6px 12px; border-radius: 999px;
+  background: rgba(24, 121, 66, 0.1); font-size: var(--fs13); font-weight: 800; color: var(--cj-donate-text);
+}
+.cj-passos { display: grid; gap: 12px; }
+.cj-passos li {
+  display: flex; align-items: flex-start; gap: 12px; padding: 16px; border-radius: var(--cj-r-md);
+  border: 1px solid rgba(40, 37, 35, 0.1); background: var(--cj-surface);
+}
+.cj-passo-icone {
+  position: relative; display: flex; width: 48px; height: 48px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 999px; background: rgba(24, 121, 66, 0.1); color: var(--cj-donate);
+}
+.cj-passo-icone > span {
+  position: absolute; top: -4px; right: -4px; display: flex; width: 20px; height: 20px; align-items: center; justify-content: center;
+  border-radius: 999px; background: var(--cj-donate); font-size: var(--fs11); font-weight: 800; color: #fff;
+}
+.cj-passos h3 { font-size: var(--fs15); font-weight: 800; line-height: 1.25; color: var(--cj-ink-900); }
+.cj-passos p { margin-top: 4px; font-size: var(--fs13); line-height: 1.5; color: var(--cj-ink-600); }
+@media (min-width: 640px) {
+  .cj-passos { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .cj-passos li { flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+}
+
+/* ── 09 transparência ─────────────────────────────────────────────── */
+.cj .cj-tabela-rotulo { margin-bottom: -8px; font-size: var(--fs12); font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--cj-ink-600); }
+.cj-tabela { overflow: hidden; border: 1px solid rgba(40, 37, 35, 0.1); border-radius: var(--cj-r-md); box-shadow: var(--cj-shadow); }
+.cj .cj-tabela table { width: 100%; margin: 0; border-collapse: collapse; background: var(--cj-surface); font-size: inherit; text-align: left; }
+.cj .cj-tabela tr { border-bottom: 1px solid rgba(40, 37, 35, 0.07); }
+.cj .cj-tabela tr:last-child { border-bottom: 0; }
+.cj .cj-tabela th, .cj .cj-tabela td { padding: 12px 16px; border: 0; background: var(--cj-surface); line-height: 1.6; vertical-align: middle; }
+.cj .cj-tabela th { font-size: var(--fs14); font-weight: 400; color: var(--cj-ink-600); }
+.cj .cj-tabela td { white-space: nowrap; text-align: right; font-size: var(--fs14); font-weight: 800; font-variant-numeric: tabular-nums; color: var(--cj-ink-900); }
+.cj-tabela th > span { display: flex; align-items: center; gap: 8px; }
+.cj-tabela th > span::before { content: ""; width: 8px; height: 8px; flex-shrink: 0; border-radius: 999px; background: var(--dot); }
+.cj .cj-tabela tr.is-total th, .cj .cj-tabela tr.is-total td { padding-block: 16px; background: var(--cj-surface-alt); }
+.cj .cj-tabela tr.is-total th { font-weight: 800; color: var(--cj-ink-900); }
+.cj .cj-tabela tr.is-total td { font-size: clamp(0.93rem, 0.837rem + 0.372vw, 1.163rem); color: var(--cj-action); }
+.cj-numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (min-width: 640px) { .cj-numeros { gap: 16px; } }
+.cj-numeros li {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px; text-align: center;
+  border: 1px solid rgba(40, 37, 35, 0.1); border-radius: var(--cj-r-md); background: var(--cj-surface); box-shadow: var(--cj-shadow);
+}
+.cj-numeros .is-valor { font-size: clamp(1.511rem, 1.209rem + 1.116vw, 2.093rem); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: var(--cj-donate-text); }
+.cj-numeros .is-rotulo { font-size: var(--fs13); font-weight: 800; line-height: 1.25; color: var(--cj-ink-900); }
+.cj-numeros .is-nota { font-size: var(--fs12); line-height: 1.4; color: var(--cj-ink-600); }
+
+/* ── 10 atualizações ──────────────────────────────────────────────── */
+.cj-linha li { position: relative; padding: 0 0 28px 24px; border-left: 2px solid rgba(40, 37, 35, 0.1); }
+.cj-linha li:last-child { padding-bottom: 0; border-left-color: transparent; }
+.cj-linha-marca { position: absolute; top: 6px; left: -7px; width: 12px; height: 12px; border-radius: 999px; background: var(--cj-action); }
+.cj-linha-marca.is-agora { background: var(--cj-warning); box-shadow: 0 0 0 4px rgba(200, 118, 10, 0.2); }
+.cj-linha-marca.is-aberto { background: var(--cj-surface); box-shadow: inset 0 0 0 2px var(--cj-ink-300); }
+.cj-linha .is-data { font-size: var(--fs12); font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cj-action); }
+.cj-linha h3 { margin-top: 4px; font-size: var(--fs16); font-weight: 800; line-height: 1.3; color: var(--cj-ink-900); }
+.cj-linha h3:first-child { margin-top: 0; }
+.cj-linha p:not(.is-data) { margin-top: 6px; font-size: var(--fs14); line-height: 1.6; color: var(--cj-ink-600); }
+.cj-linha strong { font-weight: 600; color: var(--cj-ink-900); }
+
+/* ── 11 documentação ──────────────────────────────────────────────── */
+.cj-documentacao { border-top: 1px solid rgba(40, 37, 35, 0.07); }
+.cj-doc { overflow: hidden; border: 1px solid rgba(40, 37, 35, 0.1); border-radius: var(--cj-r-md); background: var(--cj-surface); box-shadow: var(--cj-shadow); }
+.cj-doc-topo { display: flex; flex-direction: column; align-items: center; padding: 16px; border-bottom: 1px solid rgba(40, 37, 35, 0.07); text-align: center; }
+@media (min-width: 640px) { .cj-doc-topo { align-items: flex-start; text-align: left; } }
+.cj-doc-topo .is-titulo { font-size: var(--fs14); font-weight: 800; color: var(--cj-ink-900); }
+.cj-doc-topo .is-sub { font-size: var(--fs12); color: var(--cj-ink-600); }
+.cj-doc-topo .is-cnpj { margin-top: 4px; font-size: var(--fs13); font-weight: 600; font-variant-numeric: tabular-nums; color: var(--cj-ink-900); }
+.cj-doc-preview { position: relative; display: block; width: 100%; aspect-ratio: 16 / 11; overflow: hidden; background: var(--cj-surface); }
+.cj .cj-doc-preview img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.cj .cj-doc-link {
+  display: flex; min-height: 48px; align-items: center; justify-content: center; gap: 8px; padding-inline: 16px;
+  border-top: 1px solid rgba(40, 37, 35, 0.1); font-size: var(--fs13); font-weight: 800; color: var(--cj-action); transition: background-color 0.2s;
+}
+.cj .cj-doc-link:hover { background: var(--cj-surface-alt); color: var(--cj-action); }
+@media (min-width: 640px) { .cj .cj-doc-link { justify-content: flex-start; } }
+.cj-canais { display: grid; gap: 12px; }
+@media (min-width: 640px) { .cj-canais { grid-template-columns: 1fr 1fr; } .cj-canais .is-largo { grid-column: span 2; } }
+.cj .cj-canal {
+  display: flex; height: 100%; flex-direction: column; align-items: center; gap: 4px; padding: 16px; text-align: center;
+  border: 1px solid rgba(40, 37, 35, 0.1); border-radius: var(--cj-r-md); background: var(--cj-surface); box-shadow: var(--cj-shadow);
+  transition: border-color 0.2s;
+}
+.cj .cj-canal:hover { border-color: rgba(24, 121, 66, 0.5); }
+@media (min-width: 640px) { .cj .cj-canal { align-items: flex-start; text-align: left; } }
+.cj-canal .is-tipo { display: flex; align-items: center; gap: 8px; font-size: var(--fs12); font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--cj-action); }
+.cj-canal .is-valor { word-break: break-word; font-size: var(--fs14); font-weight: 600; line-height: 1.5; color: var(--cj-ink-900); }
+.cj-canal .is-nota { font-size: var(--fs12); line-height: 1.4; color: var(--cj-ink-600); }
+.cj-canal .is-acao { display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 8px; font-size: var(--fs13); font-weight: 800; color: var(--cj-donate-text); }
+
+/* ── 12 faq ───────────────────────────────────────────────────────── */
+.cj-faq-lista { display: flex; flex-direction: column; gap: 8px; }
+.cj-faq-lista details { border: 1px solid rgba(40, 37, 35, 0.1); border-radius: var(--cj-r-md); background: var(--cj-surface); }
+.cj-faq-lista details[open] { box-shadow: var(--cj-shadow); }
+.cj-faq-lista summary {
+  display: flex; min-height: 56px; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px;
+  list-style: none; cursor: pointer; text-align: left; font-size: var(--fs15); font-weight: 800; line-height: 1.35; color: var(--cj-ink-900);
+}
+.cj-faq-lista summary::-webkit-details-marker { display: none; }
+.cj-faq-lista summary > span { flex: 1; }
+.cj-faq-lista summary svg { align-self: flex-start; margin-top: 2px; color: var(--cj-ink-600); transition: transform 0.2s; }
+.cj-faq-lista details[open] summary svg { transform: rotate(180deg); }
+.cj-faq-lista .ln-faq-answer { padding: 0 16px 16px; text-align: left; font-size: var(--fs14); line-height: 1.6; color: var(--cj-ink-600); }
+.cj .cj-faq-lista .ln-faq-answer a { font-weight: 700; color: var(--cj-action); text-decoration: underline; text-underline-offset: 2px; }
+.cj-faq-lista .ln-faq-answer strong { font-weight: 600; color: var(--cj-ink-900); }
+.cj-faq-ajuda { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-top: 8px; text-align: center; }
+.cj-faq-ajuda p { font-size: var(--fs15); color: var(--cj-ink-600); }
+.cj .cj-btn-whatsapp, .cj .cj-btn-whatsapp:hover, .cj .cj-btn-whatsapp:focus {
+  min-height: 52px; padding-inline: 32px; background: #25d366; color: #fff; text-transform: none; letter-spacing: 0;
+  font-size: var(--fs15); box-shadow: var(--cj-shadow);
+}
+.cj .cj-btn-whatsapp:hover { filter: brightness(0.95); }
+
+/* ── 13 fechamento ────────────────────────────────────────────────── */
+.cj-final { padding-block: clamp(3rem, 7vh, 5rem); }
+.cj-final .cj-container { display: flex; flex-direction: column; gap: 16px; text-align: center; }
+.cj-final h2 { max-width: 24ch; margin-inline: auto; font-size: clamp(1.395rem, 0.93rem + 1.86vw, 2.209rem); font-weight: 800; line-height: 1.15; }
+.cj-final-btns { display: flex; flex-direction: column; gap: 12px; }
+@media (min-width: 768px) { .cj-final-btns { flex-direction: row; } }
+.cj .cj-final-btns .cj-btn { flex: 1 1 0; min-height: 56px; padding-inline: 24px; font-size: clamp(0.872rem, 1.488vh, 0.988rem); }
+
+/* ── barra fixa + WhatsApp ────────────────────────────────────────── */
+body { padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+#cpStickyBar {
+  position: fixed; inset-inline: 0; bottom: 0; z-index: 70; padding-bottom: env(safe-area-inset-bottom);
+  border-top: 1px solid rgba(40, 37, 35, 0.1); background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(8px);
+  box-shadow: 0 -8px 24px -8px rgba(0, 0, 0, 0.12);
+  transform: translateY(110%); pointer-events: none; transition: transform 0.28s ease-out;
+}
+#cpStickyBar.is-visible { transform: none; pointer-events: auto; }
+.cj-barra { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 8px; padding-top: 16px; padding-bottom: 10px; }
+@media (min-width: 640px) { .cj-barra { flex-wrap: nowrap; gap: 12px; padding-bottom: 12px; } }
+.cj .cj-barra .cj-btn { flex: 1; min-height: 46px; padding-inline: 16px; font-size: var(--fs13); letter-spacing: 0.02em; }
+.cj .cj-barra .cj-btn-donate { box-shadow: 0 8px 20px -8px rgba(27, 138, 75, 0.6); }
+@media (min-width: 640px) { .cj .cj-barra .cj-btn { flex: none; min-height: 56px; padding-inline: 20px; font-size: var(--fs14); } }
+
+#cpWaFloat {
+  position: fixed; right: 12px; bottom: calc(env(safe-area-inset-bottom) + 84px); z-index: 71; display: flex; align-items: center; gap: 8px;
+  opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity 0.28s, transform 0.28s;
+}
+@media (min-width: 640px) { #cpWaFloat { right: 20px; bottom: calc(env(safe-area-inset-bottom) + 96px); } }
+#cpWaFloat.is-visible { opacity: 1; pointer-events: auto; transform: none; }
+.cj .cj-wa-rotulo {
+  padding: 6px 12px; border: 1px solid rgba(40, 37, 35, 0.1); border-radius: 999px; background: #fff;
+  font-size: var(--fs12); font-weight: 700; color: var(--cj-ink-900); white-space: nowrap; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+.cj .cj-wa-botao {
+  display: flex; width: 44px; height: 44px; align-items: center; justify-content: center; border-radius: 999px;
+  background: #25d366; color: #fff; box-shadow: 0 6px 18px -2px rgba(37, 211, 102, 0.45); transition: transform 0.2s;
+}
+.cj .cj-wa-botao:hover { color: #fff; transform: scale(1.05); }
+
+/* ── apelo de saída ───────────────────────────────────────────────── */
+@keyframes cj-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cj-fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.cj-saida {
+  position: fixed; inset: 0; z-index: 9500; display: flex; align-items: center; justify-content: center; padding: 12px;
+  background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(8px); animation: cj-fade-in 0.2s ease-out both;
+}
+@media (min-width: 640px) { .cj-saida { padding: 16px; } }
+.cj-saida-box {
+  position: relative; display: flex; width: 100%; max-width: 400px; max-height: calc(100dvh - 1.5rem); flex-direction: column;
+  align-items: center; gap: 12px; overflow-y: auto; padding: 32px 24px 24px; border-radius: 24px; background: #fff; text-align: center;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); outline: none;
+  animation: cj-fade-up 0.28s ease-out both;
+}
+.cj .cj-saida-fechar, .cj .cj-saida-fechar:hover, .cj .cj-saida-fechar:focus {
+  position: absolute; top: 12px; right: 12px; display: flex; width: 34px; height: 34px; align-items: center; justify-content: center;
+  padding: 0; border: 0; border-radius: 999px; background: var(--cj-surface-alt); color: var(--cj-ink-600);
+}
+.cj .cj-saida-fechar:hover { background: rgba(40, 37, 35, 0.1); }
+.cj-saida-icone {
+  display: flex; width: 76px; height: 76px; align-items: center; justify-content: center; border-radius: 999px; color: #fff;
+  background: linear-gradient(to bottom right, var(--cj-action), var(--cj-action-hover)); box-shadow: 0 10px 15px -3px rgba(191, 5, 33, 0.4);
+}
+.cj .cj-saida-titulo { margin-top: 4px; font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.65rem); font-weight: 800; line-height: 1.2; color: var(--cj-action-hover); }
+.cj-saida-texto { max-width: 38ch; font-size: var(--fs15); line-height: 1.55; color: var(--cj-ink-600); }
+.cj-saida-destaque { font-size: var(--fs15); font-weight: 800; color: var(--cj-action); }
+.cj .cj-saida-copiar, .cj .cj-saida-copiar:hover, .cj .cj-saida-copiar:focus {
+  display: inline-flex; width: 100%; min-height: 56px; align-items: center; justify-content: center; gap: 10px; margin-top: 8px; padding: 0 24px;
+  border: 0; border-radius: 16px; background: linear-gradient(to right, var(--cj-action), var(--cj-action-hover)); color: #fff;
+  font-family: var(--cj-font); font-size: var(--fs16); font-weight: 800; white-space: nowrap;
+  box-shadow: 0 10px 15px -3px rgba(191, 5, 33, 0.3); transition: filter 0.2s;
+}
+.cj .cj-saida-copiar:hover { filter: brightness(1.1); }
+.cj-saida-depois { display: flex; flex-direction: column; gap: 4px; font-size: var(--fs13); line-height: 1.45; color: var(--cj-ink-600); }
+.cj-saida-chave { user-select: all; word-break: break-all; font-size: var(--fs15); font-weight: 800; color: var(--cj-ink-900); }
+
+@media (prefers-reduced-motion: reduce) {
+  .cj-paw-step { animation: none; opacity: 1; }
+  .cj *, .cj *::before, .cj *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+1b:["$","div",null,{"className":"cj cj-page","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$20"}}],"$L21","$L22","$L23"]}]
+24:T16e4,
+  #cjBarra, #cjWa { font-family: var(--font-inter), "Inter", system-ui, sans-serif; }
+  #cjBarra:not(.is-visible), #cjWa:not(.is-visible) { display: none; }
+  #cjBarra.is-visible, #cjWa.is-visible { animation: cjb-fade-up .28s ease-out both; }
+  @keyframes cjb-fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+  #cjBarra {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    border-top: 1px solid rgba(40,37,35,.1);
+    background: rgba(255,255,255,.98);
+    box-shadow: 0 -8px 24px -8px rgba(0,0,0,.12);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  #cjBarra .cjb {
+    width: 100%; max-width: 1040px; margin-inline: auto; padding-inline: 20px;
+    display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center;
+    gap: 8px; padding-top: 16px; padding-bottom: 10px;
+    box-sizing: border-box;
+  }
+  #cjBarra .cjb-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    white-space: nowrap; border-radius: 9999px; text-decoration: none;
+    line-height: 1.6; cursor: pointer; box-sizing: border-box;
+    transition: color .15s, background-color .15s, border-color .15s;
+  }
+  #cjBarra .cjb-btn:focus-visible { outline: 2px solid #282523; outline-offset: 2px; }
+
+  #cjBarra .cjb-mensal {
+    position: relative; order: -1; flex: 0 0 100%;
+    min-height: 54px; gap: 10px; padding: 0 20px;
+    background: #bf0521; color: #fff;
+    box-shadow: 0 10px 28px -8px rgba(191,5,33,.6);
+    --onda-base: 0 10px 28px -8px rgba(191,5,33,.6); /* a onda (cj-onda, estilos.js) soma a esta sombra */
+  }
+  #cjBarra .cjb-mensal:hover { background: #99041a; color: #fff; }
+  #cjBarra .cjb-mensal svg { flex-shrink: 0; }
+  #cjBarra .cjb-selo {
+    position: absolute; top: -10px; right: 16px;
+    padding: 2px 8px; border-radius: 9999px;
+    border: 1px solid rgba(191,5,33,.25); background: #fff; color: #bf0521;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    font-size: clamp(0.594rem, 0.581rem + 0.054vw, 0.625rem);
+    font-weight: 800; text-transform: uppercase; letter-spacing: .06em; line-height: 1.6;
+  }
+  #cjBarra .cjb-mensal__txt {
+    display: flex; min-width: 0; flex-direction: column; align-items: center;
+    text-align: center; line-height: 1.25;
+  }
+  #cjBarra .cjb-mensal__titulo {
+    font-size: clamp(0.781rem, 0.757rem + 0.109vw, 0.844rem);
+    font-weight: 800; text-transform: uppercase; letter-spacing: .03em;
+  }
+  #cjBarra .cjb-mensal__apoio {
+    font-size: clamp(0.625rem, 0.613rem + 0.054vw, 0.656rem);
+    font-weight: 600; text-transform: none; letter-spacing: normal; opacity: .9;
+  }
+
+  #cjBarra .cjb-doar,
+  #cjBarra .cjb-pix {
+    flex: 1 1 0%; min-height: 46px; gap: 8px; padding: 0 16px;
+    font-size: clamp(0.719rem, 0.694rem + 0.109vw, 0.781rem);
+    font-weight: 800; text-transform: uppercase; letter-spacing: .02em;
+  }
+  #cjBarra .cjb-doar {
+    background: #187942; color: #fff;
+    box-shadow: 0 8px 20px -8px rgba(27,138,75,.6);
+  }
+  #cjBarra .cjb-doar:hover { background: #146b3a; color: #fff; }
+  #cjBarra .cjb-pix {
+    border: 1px solid rgba(40,37,35,.15); background: #fff; color: #282523;
+  }
+  #cjBarra .cjb-pix:hover { background: rgba(40,37,35,.05); }
+  #cjBarra .cjb-pix.is-copiado,
+  #cjBarra .cjb-pix.is-copiado:hover {
+    border-color: #187942; background: rgba(24,121,66,.1); color: #146b3a;
+  }
+
+  @media (min-width: 640px) {
+    #cjBarra .cjb { flex-wrap: nowrap; gap: 12px; padding-bottom: 12px; }
+    #cjBarra .cjb-mensal { order: 1; flex: 1 1 0%; min-height: 56px; }
+    #cjBarra .cjb-mensal__titulo { font-size: clamp(0.813rem, 0.782rem + 0.136vw, 0.891rem); }
+    #cjBarra .cjb-doar,
+    #cjBarra .cjb-pix {
+      flex: none; min-height: 56px; padding: 0 20px;
+      font-size: clamp(0.781rem, 0.757rem + 0.109vw, 0.844rem);
+    }
+  }
+  @media (min-width: 768px) {
+    #cjBarra .cjb { padding-inline: 32px; }
+  }
+
+  #cjWa {
+    position: fixed; right: 12px; z-index: 40;
+    bottom: calc(env(safe-area-inset-bottom) + var(--cj-barra-h, 112px) + 12px);
+    align-items: center; gap: 8px; white-space: nowrap; text-decoration: none;
+  }
+  #cjWa.is-visible { display: flex; }
+  #cjWa .cjw-rotulo {
+    border-radius: 9999px; border: 1px solid rgba(40,37,35,.1); background: #fff;
+    padding: 6px 12px; color: #282523;
+    font-size: clamp(0.688rem, 0.675rem + 0.054vw, 0.719rem); font-weight: 700; line-height: 1.6;
+    box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  }
+  #cjWa .cjw-botao {
+    display: flex; width: 44px; height: 44px; flex-shrink: 0;
+    align-items: center; justify-content: center; border-radius: 9999px;
+    background: #25d366; color: #fff;
+    box-shadow: 0 6px 18px -2px rgba(37,211,102,.45);
+    transition: transform .2s;
+  }
+  #cjWa:hover .cjw-botao { transform: scale(1.05); }
+
+  /* "Fale Conosco" entra no ícone quando a pessoa rola (12-inline.js põe
+     .is-recolhido): o balão cobria o texto das seções. Encolhe para a direita,
+     para dentro do botão verde; no desktop o hover traz de volta. */
+  #cjWa .cjw-rotulo {
+    max-width: 160px; overflow: hidden; transform-origin: right center;
+    transition: transform .35s ease, opacity .25s ease, max-width .35s ease,
+      padding .35s ease, margin .35s ease, border-width .35s ease;
+  }
+  #cjWa.is-recolhido .cjw-rotulo {
+    max-width: 0; margin-right: -8px; padding-inline: 0; border-width: 0;
+    opacity: 0; transform: translateX(22px) scale(.4); pointer-events: none;
+  }
+  @media (hover: hover) {
+    #cjWa.is-recolhido:hover .cjw-rotulo {
+      max-width: 160px; margin-right: 0; padding-inline: 12px; border-width: 1px;
+      opacity: 1; transform: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #cjWa .cjw-rotulo { transition: none; }
+  }
+  @media (min-width: 640px) {
+    #cjWa { right: 20px; }
+  }
+
+1c:["$","div",null,{"className":"cj-fixos","children":[["$","div",null,{"className":"cj","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}],"$L25","$L26"]}],"$L27","$L28"]}]
+1d:["$","$L29",null,{}]
+1e:["$","$L2a",null,{"scripts":[{"src":"/legacy/home/03-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/04-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/11-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/12-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/13-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/14-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/15-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/doar/17-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/home/18-inline.js","attrs":{"data-legacy-inline":""}},{"src":"/legacy/doar/google.js","attrs":{"data-legacy-inline":""}}]}]
+2b:I[52963,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+2c:I[49801,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+3a:I[19265,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+3b:I[51342,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"SeContato"]
+3c:I[51342,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"ContatoLink"]
+3d:I[63267,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"DoarButton"]
+3e:I[63267,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"CopiarPixButton"]
+:HC["https://cdn.converteai.net",""]
+:HC"https://scripts.converteai.net"
+:HL["/_ext/larestreladomar.org/wp-content/uploads/2026/07/video-poster.webp","image",{"fetchPriority":"high"}]
+21:["$","$L2b",null,{}]
+2d:Td17,<vturb-smartplayer id="vid-6a597f8b5fe36cbe1e78e52d" style="display:block;margin:0 auto;width:100%"><div class="vturb-player-placeholder" style="position:relative;width:100%;padding:78.14761215629522% 0 0;z-index:0;background-color:black"><img src="/_ext/larestreladomar.org/wp-content/uploads/2026/07/video-poster.webp" alt="Estrela conta, em vídeo, a história do Lar Estrela do Mar; ao lado, ela carrega um animal resgatado" width="640" height="500" fetchpriority="high" decoding="async" style="position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);object-fit:cover"/><span class="cj-vturb-aro" aria-hidden="true"></span></div></vturb-smartplayer><style>.cj-vturb-aro{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:4px solid rgba(255,255,255,.35);border-top-color:#fff;animation:cj-vturb-gira .9s linear infinite}@keyframes cj-vturb-gira{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.cj-vturb-aro{animation-duration:2.4s}}</style><script>
+(function(){
+  var id = "vid-6a597f8b5fe36cbe1e78e52d";
+  var montado = null;
+  var marcado = null;
+  var marcar = function(player){
+    if (!player || player === marcado) return;
+    marcado = player;
+    var semAlt = function(){
+      player.querySelectorAll('img:not([alt])').forEach(function(img){ img.setAttribute('alt', ''); });
+    };
+    semAlt();
+    var observador = new MutationObserver(semAlt);
+    observador.observe(player, { childList: true, subtree: true });
+    setTimeout(function(){ observador.disconnect(); }, 30000);
+  };
+  var injetar = function(){
+    var s = document.createElement('script');
+    if (!document.getElementById("vturb-player-6a597f8b5fe36cbe1e78e52d")) s.id = "vturb-player-6a597f8b5fe36cbe1e78e52d";
+    s.src = "/_external/scripts.converteai.net/25b0cdcd-2b93-4910-aa45-91b9a6275957/players/6a597f8b5fe36cbe1e78e52d/v4/player.js";
+    s.async = true;
+    s.fetchPriority = 'high';
+    // O load vem logo depois de o player.js rodar: o elemento de agora é o
+    // mesmo que ele pegou com getElementById.
+    s.onload = function(){ montado = document.getElementById(id); marcar(montado); };
+    document.head.appendChild(s);
+  };
+  var carregar = function(){
+    // O elemento de agora: se a hidratação falhou, já é o da página refeita.
+    var player = document.getElementById(id);
+    var img = player && player.querySelector('img');
+    var pronto = img && img.decode ? img.decode().catch(function(){}) : Promise.resolve();
+    pronto.then(function(){
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){
+        setTimeout(injetar, 0);
+      }); });
+    });
+  };
+  if (document.readyState === 'complete') carregar();
+  else window.addEventListener('load', carregar, { once: true });
+  marcar(document.getElementById(id));
+  // Hidratação refeita depois de o player.js montar: ele ficou num elemento
+  // fora da página. Roda de novo no novo (ver o comentário do topo).
+  var vigia = new MutationObserver(function(){
+    if (!montado || montado.isConnected) return;
+    var novo = document.getElementById(id);
+    if (!novo) return;
+    montado = null;
+    marcar(novo);
+    injetar();
+  });
+  vigia.observe(document.documentElement, { childList: true, subtree: true });
+  setTimeout(function(){ vigia.disconnect(); }, 60000);
+})();
+</script>22:["$","main",null,{"id":"conteudo","children":[["$","section",null,{"className":"cj-hero","id":"inicio","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"\n  .cj-hero .cj-btn-mensal { position: relative; }\n  .cj-hero .cj-selo-rec {\n    position: absolute; top: -10px; right: 16px;\n    padding: 2px 8px; border-radius: 9999px;\n    border: 1px solid rgba(191,5,33,.25); background: #fff; color: #bf0521;\n    box-shadow: 0 2px 8px rgba(0,0,0,.12);\n    font-size: clamp(0.594rem, 0.581rem + 0.054vw, 0.625rem);\n    font-weight: 800; text-transform: uppercase; letter-spacing: .06em; line-height: 1.6;\n  }\n  @media (min-width: 640px) {\n    .cj-hero .cj-hero-btns { margin-top: 10px; }\n  }\n"}}],["$","$L2c",null,{}],["$","div",null,{"className":"cj-hero-inner","children":[["$","div",null,{"className":"cj-hero-head","children":[["$","h1",null,{"children":[["$","span",null,{"children":"Uma mãe desesperada!"}],["$","span",null,{"className":"is-accent","children":"212 filhinhos que sofrem todos os dias."}]]}],["$","p",null,{"className":"cj-hero-lead","children":"Ajude a salvar um lar de anjinhos de patas."}]]}],["$","div",null,{"className":"cj-hero-video","dangerouslySetInnerHTML":{"__html":"$2d"}}],"$L2e"]}]]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39"]}]
+23:["$","$L3a",null,{}]
+25:["$","$L3b",null,{"campos":["whatsappHref"],"children":["$","$L3c",null,{"campo":"whatsappHref","id":"cjWa","target":"_blank","rel":"noopener noreferrer","aria-label":"Falar no WhatsApp","children":[["$","span",null,{"className":"cjw-rotulo","children":"Fale Conosco"}],["$","span",null,{"className":"cjw-botao","children":["$","svg",null,{"width":24,"height":24,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":["$","path",null,{"d":"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.65-1.24-1.46-1.38-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.24.25-.41.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"}]}]}]]}]}]
+26:["$","div",null,{"id":"cjBarra","role":"complementary","aria-label":"Barra de doação","children":["$","div",null,{"className":"cjb","children":[["$","$L3d",null,{"freq":"mensal","className":"cjb-btn cjb-mensal cj-onda","children":[["$","span",null,{"className":"cjb-selo","aria-hidden":"true","children":"Recomendado"}],["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":[["$","ellipse",null,{"cx":"7","cy":"8.2","rx":"2.1","ry":"2.7"}],["$","ellipse",null,{"cx":"12","cy":"6.4","rx":"2.1","ry":"2.8"}],["$","ellipse",null,{"cx":"17","cy":"8.2","rx":"2.1","ry":"2.7"}],["$","ellipse",null,{"cx":"19.6","cy":"13.2","rx":"1.9","ry":"2.3"}],["$","ellipse",null,{"cx":"4.4","cy":"13.2","rx":"1.9","ry":"2.3"}],["$","path",null,{"d":"M12 12.2c2.8 0 5.2 2 5.2 4.4 0 2-1.6 3.2-3.4 3.2-.8 0-1.3-.3-1.8-.3s-1 .3-1.8.3c-1.8 0-3.4-1.2-3.4-3.2 0-2.4 2.4-4.4 5.2-4.4Z"}]]}],["$","span",null,{"className":"cjb-mensal__txt","children":[["$","span",null,{"className":"cjb-mensal__titulo","children":"Quero ajudar todo mês"}],["$","span",null,{"className":"cjb-mensal__apoio","children":"A partir de R$ 15/mês"}]]}]]}],[["$","$L3d",null,{"className":"cjb-btn cjb-doar","children":[["$","svg",null,{"width":17,"height":17,"viewBox":"0 0 24 24","fill":"currentColor","stroke":"none","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"}]}],"Doar agora"]}],["$","$L3e",null,{"className":"cjb-btn cjb-pix","copiedClassName":"is-copiado","label":"Copiar Pix","copiedLabel":"Chave copiada!","copiedIcon":"barra","iconSize":17}]]]}]}]
+3f:T7833,
+#cpDonationModal {
+  --ink-900: #282523; --ink-600: #56504b; --ink-300: #b9b2ac;
+  --surface: #fff; --surface-alt: #faf7f4;
+  --action: #bf0521; --donate: #187942; --donate-hover: #146b3a; --donate-text: #146b3a;
+  --warning: #c8760a; --highlight: #f4bc4b; --highlight-hover: #e2a933;
+  --cp-titulo: #2c425c; --cp-numero: #1a2535; --cp-borda: #e4e9f0; --cp-legenda: #6b7a90; --cp-prefixo-bg: #fdf0f1;
+
+  /* escala normal (checkout) */
+  --fs10: clamp(0.594rem, 0.581rem + 0.054vw, 0.625rem);
+  --fs11: clamp(0.625rem, 0.613rem + 0.054vw, 0.656rem);
+  --fs12: clamp(0.688rem, 0.675rem + 0.054vw, 0.719rem);
+  --fs13: clamp(0.719rem, 0.694rem + 0.109vw, 0.781rem);
+  --fs14: clamp(0.781rem, 0.757rem + 0.109vw, 0.844rem);
+  --fs15: clamp(0.813rem, 0.782rem + 0.136vw, 0.891rem);
+  --fs16: clamp(0.875rem, 0.851rem + 0.109vw, 0.938rem);
+  --fs19: clamp(0.969rem, 0.908rem + 0.272vw, 1.125rem);
+  /* escala × 1,2 (tela de valores) */
+  --g9: 0.676rem;
+  --g11-5: clamp(0.787rem, 0.773rem + 0.065vw, 0.826rem);
+  --g12: clamp(0.826rem, 0.81rem + 0.065vw, 0.863rem);
+  --g13: clamp(0.863rem, 0.833rem + 0.131vw, 0.937rem);
+  --g14: clamp(0.937rem, 0.908rem + 0.131vw, 1.013rem);
+  --g15: clamp(0.976rem, 0.938rem + 0.163vw, 1.069rem);
+  --g16: clamp(1.05rem, 1.021rem + 0.131vw, 1.126rem);
+  --g17: clamp(1.087rem, 1.044rem + 0.196vw, 1.2rem);
+
+  position: fixed; inset: 0; z-index: 9000;
+  display: none; align-items: center; justify-content: center;
+  padding: 10px;
+  font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+  font-size: clamp(0.938rem, 0.913rem + 0.109vw, 1rem);
+  line-height: 1.6; color: var(--ink-900);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+#cpDonationModal.is-open { display: flex; }
+#cpDonationModal[data-etapa]:not([data-etapa="step1"]) { padding: 12px; }
+@media (min-width: 640px) {
+  #cpDonationModal, #cpDonationModal[data-etapa]:not([data-etapa="step1"]) { padding: 16px; }
+}
+#cpDonationModal *, #cpDonationModal *::before, #cpDonationModal *::after { box-sizing: border-box; }
+#cpDonationModal :is(h2, p, ol, dl, dd) { margin: 0; padding: 0; }
+#cpDonationModal ol { list-style: none; }
+#cpDonationModal h2 { font-family: inherit; text-wrap: balance; }
+#cpDonationModal p { text-wrap: pretty; }
+#cpDonationModal svg { flex-shrink: 0; }
+#cpDonationModal .hidden { display: none !important; }
+#cpDonationModal button {
+  appearance: none; -webkit-appearance: none; margin: 0; padding: 0; border: 0; border-radius: 0;
+  background: none; color: inherit; font: inherit; line-height: inherit; letter-spacing: inherit;
+  text-transform: none; text-align: center; white-space: normal; box-shadow: none; width: auto;
+  -webkit-tap-highlight-color: transparent; transition: background-color .15s, border-color .15s, color .15s, opacity .15s;
+}
+#cpDonationModal button:not(:disabled) { cursor: pointer; }
+#cpDonationModal label { display: block; line-height: inherit; vertical-align: baseline; }
+#cpDonationModal :where(a, button, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--action); outline-offset: 2px; border-radius: 2px;
+}
+
+/* ── o fundo ─────────────────────────────────────────────────────────── */
+#cpDonationModal .cp-modal-overlay {
+  position: absolute; inset: 0; cursor: pointer;
+  background: rgba(0, 0, 0, .6);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  animation: cpvFadeIn .2s ease-out both;
+}
+#cpDonationModal[data-etapa]:not([data-etapa="step1"]) .cp-modal-overlay {
+  background: rgba(11, 10, 9, .7); backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+
+/* ── o cartão ────────────────────────────────────────────────────────── */
+#cpDonationModal .cp-modal-box {
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column; overflow: hidden;
+  width: 100%; max-width: 420px; max-height: 92dvh;
+  background: var(--surface);
+  border: 1px solid rgba(229, 229, 229, .9); border-radius: 16px;
+  box-shadow: 0 30px 80px rgba(191, 5, 33, .2);
+  animation: cpvFadeUp .28s ease-out both;
+}
+#cpDonationModal[data-etapa]:not([data-etapa="step1"]) .cp-modal-box {
+  max-width: 520px; border: 0; border-radius: 8px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);
+}
+@media (min-width: 640px) {
+  #cpDonationModal[data-etapa]:not([data-etapa="step1"]) .cp-modal-box { max-width: 580px; }
+}
+#cpDonationModal .donation-form { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+/* Cada etapa é cabeçalho, miolo e rodapé - só o miolo rola. */
+#cpDonationModal .step { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+
+@keyframes cpvFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cpvFadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes cpvSpin { to { transform: rotate(360deg); } }
+@keyframes cpvPing { 75%, 100% { transform: scale(2); opacity: 0; } }
+@keyframes cpvPulse { 50% { opacity: .5; } }
+/* A onda do modal antigo (dformContinueGlow), de volta nos dois botões
+   âmbar: o halo pulsa em vez de ficar parado. */
+@keyframes cpvOnda {
+  0%, 100% { box-shadow: 0 0 6px 0 rgba(243, 182, 57, .3); }
+  50% { box-shadow: 0 0 13px 1px rgba(243, 182, 57, .8); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #cpDonationModal .cpv-continuar:not(:disabled), #cpDonationModal .ck-gerar { animation: cpvOnda 1.45s ease-in-out infinite; }
+}
+
+/* ── modo da doação ──────────────────────────────────────────────────── */
+#donation:not(.is-mensal) .so-mensal { display: none !important; }
+#donation.is-mensal .so-unica { display: none !important; }
+#donation:not(.is-woovi) .so-woovi { display: none !important; }
+#donation.is-somente-mensal .cpv-abas { display: none; }
+#donation:not(.is-somente-mensal) .cpv-faixa { display: none; }
+
+/* ══ step1: a tela de valores (bloco 17 do Caio) ═════════════════════ */
+#cpDonationModal .cpv-head {
+  display: flex; flex-shrink: 0; align-items: center; justify-content: space-between; gap: 12px;
+  padding: clamp(0.875rem, 2.4vh, 1.5rem) 20px 0;
+}
+#cpDonationModal .cpv-head__lead { display: flex; min-width: 0; align-items: center; gap: 12px; }
+#cpDonationModal .cpv-emblema {
+  display: flex; width: 44px; height: 44px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 14px; background: var(--cp-prefixo-bg); color: var(--action);
+}
+#cpDonationModal .cpv-titulo { font-size: var(--g17); font-weight: 800; line-height: 1.25; color: var(--cp-titulo); }
+#cpDonationModal .cpv-fechar {
+  display: flex; width: 38px; height: 38px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 9999px; background: #f5f5f5; color: #6b6b6b;
+}
+#cpDonationModal .cpv-fechar:hover { background: rgba(40, 37, 35, .1); color: #6b6b6b; }
+
+#cpDonationModal .cpv-corpo {
+  min-height: 0; flex: 1 1 auto; overflow-y: auto; overscroll-behavior: contain;
+  padding: 0 20px clamp(0.75rem, 2.2vh, 1.25rem);
+}
+
+#cpDonationModal .cpv-abas {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+  margin-top: clamp(0.625rem, 1.9vh, 1rem);
+}
+#cpDonationModal .cpv-aba {
+  display: flex; min-height: 42px; align-items: center; justify-content: center;
+  border: 1px solid var(--cp-borda); border-radius: 8px; padding: 0 12px;
+  background: var(--surface); color: var(--cp-legenda);
+  font-size: var(--g13); font-weight: 700;
+}
+#cpDonationModal .cpv-aba:hover { border-color: rgba(191, 5, 33, .4); background: var(--surface); color: var(--cp-titulo); }
+#cpDonationModal .cpv-aba[aria-selected="true"],
+#cpDonationModal .cpv-aba[aria-selected="true"]:hover,
+#cpDonationModal .cpv-faixa {
+  border: 0; background: var(--action); color: #fff; box-shadow: 0 2px 8px rgba(191, 5, 33, .35);
+}
+#cpDonationModal .cpv-faixa { margin-top: clamp(0.625rem, 1.9vh, 1rem); }
+
+#cpDonationModal .amount-options {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+  margin-top: clamp(0.625rem, 1.9vh, 1rem);
+}
+#cpDonationModal .cpv-valor {
+  position: relative; display: flex; min-height: 48px; flex-direction: column; align-items: center; justify-content: center;
+  border: 1px solid var(--cp-borda); border-radius: 10px; padding: 12px 4px;
+  background: var(--surface); color: var(--cp-numero);
+  font-size: var(--g15); font-weight: 700; white-space: nowrap;
+}
+#cpDonationModal .cpv-valor:hover { border-color: rgba(191, 5, 33, .4); background: var(--surface); color: var(--cp-numero); }
+#cpDonationModal .cpv-valor.active,
+#cpDonationModal .cpv-valor.active:hover { border-color: var(--action); background: rgba(191, 5, 33, .06); color: var(--action); }
+#cpDonationModal .cpv-selo {
+  position: absolute; top: -8px; left: 50%; transform: translateX(-50%);
+  border-radius: 4px; padding: 3px 6px; background: #f5a623; color: #181818;
+  font-size: var(--g9); font-weight: 700; text-align: center; white-space: nowrap; pointer-events: none;
+}
+
+#cpDonationModal .cpv-livre {
+  margin-top: clamp(0.75rem, 2.2vh, 1.25rem);
+  font-size: var(--g14); font-weight: 600; color: #404048;
+}
+#cpDonationModal .currency-input-wrapper {
+  display: flex; margin-top: 8px; overflow: hidden;
+  border: 1px solid var(--cp-borda); border-radius: 10px;
+}
+#cpDonationModal .currency-input-wrapper:focus-within { border-color: var(--action); }
+#cpDonationModal .currency-input-wrapper:has(input.invalid) { border-color: var(--action); }
+#cpDonationModal .currency-input-wrapper .prefix {
+  display: flex; width: 58px; flex-shrink: 0; align-items: center; justify-content: center;
+  background: var(--cp-prefixo-bg); color: var(--action); font-size: var(--g17); font-weight: 700;
+}
+#cpDonationModal .currency-input-wrapper input {
+  width: 100%; min-height: 54px; margin: 0; padding: 0 12px;
+  border: 0; border-radius: 0; outline: none; box-shadow: none; background: var(--surface);
+  font: inherit; font-size: 19px; font-weight: 600; line-height: 1.6; color: var(--cp-numero);
+}
+#cpDonationModal .currency-input-wrapper input::placeholder { font-weight: 400; color: rgba(107, 122, 144, .7); }
+
+#cpDonationModal .cpv-rodape {
+  flex-shrink: 0; background: var(--surface);
+  padding: clamp(0.5rem, 1.7vh, 0.75rem) 20px max(0.875rem, env(safe-area-inset-bottom));
+}
+#cpDonationModal .cpv-continuar {
+  display: inline-flex; width: 100%; min-height: 56px; align-items: center; justify-content: center; gap: 10px;
+  border-radius: 14px; padding: 0 24px; white-space: nowrap;
+  background: var(--highlight); color: var(--cp-titulo);
+  font-size: var(--g16); font-weight: 700; text-transform: uppercase; letter-spacing: .03em;
+  box-shadow: 0 0 10px 1px rgba(243, 182, 57, .6);
+}
+#cpDonationModal .cpv-continuar:hover { background: var(--highlight-hover); color: var(--cp-titulo); }
+#cpDonationModal .cpv-continuar:disabled,
+#cpDonationModal .cpv-continuar:disabled:hover {
+  cursor: not-allowed; opacity: .5; box-shadow: none; background: var(--highlight);
+}
+#cpDonationModal .cpv-seguro {
+  display: none; align-items: center; justify-content: center; gap: 6px; margin-top: 8px;
+  font-size: var(--g11-5); font-weight: 500; color: var(--cp-legenda); text-align: center;
+}
+#cpDonationModal .cpv-cancele {
+  margin-top: 6px; text-align: center; font-size: var(--g12); font-weight: 600; color: var(--cp-legenda);
+}
+
+#cpDonationModal .ponto { display: block; width: 7px; height: 7px; flex-shrink: 0; border-radius: 9999px; background: var(--donate); }
+
+#cpDonationModal .error-message { display: none; margin-top: 6px; font-size: var(--fs12); font-weight: 600; color: var(--action); }
+#cpDonationModal .error-message.show { display: block; }
+#cpDonationModal .cpv-livre .error-message { font-size: var(--g12); }
+
+@media (min-width: 640px) {
+  #cpDonationModal .cpv-head { padding-left: 24px; padding-right: 24px; }
+  #cpDonationModal .cpv-corpo, #cpDonationModal .cpv-rodape { padding-left: 24px; padding-right: 24px; }
+  #cpDonationModal .amount-options { gap: 10px; }
+}
+@media (min-height: 620px) {
+  #cpDonationModal .cpv-seguro { display: flex; }
+}
+
+/* ══ checkout: dados, Pix e confirmação (bloco 18 do Caio) ══════════ */
+#cpDonationModal .ck-head { display: flex; flex-shrink: 0; align-items: center; gap: 8px; padding: 10px 12px; }
+#cpDonationModal .ck-voltar {
+  display: flex; min-height: 36px; flex-shrink: 0; align-items: center; gap: 6px;
+  border-radius: 9999px; padding: 0 8px;
+  font-size: var(--fs14); font-weight: 600; color: var(--ink-600);
+}
+#cpDonationModal .ck-voltar:hover { background: var(--surface-alt); color: var(--ink-900); }
+#cpDonationModal .ck-espaco { display: block; width: 36px; height: 36px; flex-shrink: 0; }
+#cpDonationModal .ck-titulo {
+  display: flex; flex: 1 1 0%; align-items: center; justify-content: center; gap: 6px;
+  text-align: center; font-size: var(--fs16); font-weight: 800; line-height: 1.25; color: var(--ink-900);
+}
+#cpDonationModal .ck-titulo__ok { display: none; color: var(--donate); }
+#stepPix:not(.is-gerando):not(.is-erro) .ck-titulo__ok { display: block; }
+#stepPix.is-gerando .ck-voltar { visibility: hidden; }
+#cpDonationModal .ck-fechar {
+  display: flex; width: 36px; height: 36px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 9999px; background: var(--surface-alt); color: var(--ink-600);
+}
+#cpDonationModal .ck-fechar:hover { background: rgba(40, 37, 35, .1); color: var(--ink-600); }
+
+#cpDonationModal .ck-corpo { min-height: 0; flex: 1 1 auto; overflow-y: auto; overscroll-behavior: contain; padding: 12px; }
+#stepPix .ck-corpo { background: var(--surface-alt); }
+#stepPix:is(.is-gerando, .is-erro) .ck-corpo { background: var(--surface); }
+#cpDonationModal .ck-rodape {
+  flex-shrink: 0; background: var(--surface);
+  padding: 10px 12px max(0.875rem, env(safe-area-inset-bottom));
+}
+@media (min-width: 640px) {
+  #cpDonationModal .ck-head, #cpDonationModal .ck-rodape { padding-left: 16px; padding-right: 16px; }
+  #cpDonationModal .ck-corpo { padding-left: 16px; padding-right: 16px; }
+}
+
+/* dados */
+#cpDonationModal .ck-form { display: flex; flex-direction: column; gap: 12px; }
+#cpDonationModal .ck-campo { display: flex; flex-direction: column; gap: 6px; }
+#cpDonationModal .ck-rotulo { font-size: var(--fs13); font-weight: 800; color: var(--ink-900); }
+#cpDonationModal .ck-rotulo .optional { font-weight: 600; color: var(--ink-600); }
+#cpDonationModal .ck-campo input {
+  width: 100%; min-height: clamp(46px, 6.2vh, 52px); margin: 0; padding: 0 14px;
+  border: 1px solid rgba(40, 37, 35, .12); border-radius: 16px; outline: none; box-shadow: none;
+  background: var(--surface); font: inherit; font-size: 16px; font-weight: 600; line-height: 1.6; color: var(--ink-900);
+  transition: border-color .15s;
+}
+#cpDonationModal .ck-campo input::placeholder { font-weight: 400; color: var(--ink-300); }
+#cpDonationModal .ck-campo input:focus { border-color: var(--donate); }
+#cpDonationModal .ck-campo input.invalid { border-color: var(--action); }
+#cpDonationModal .ck-campo input:disabled { cursor: not-allowed; background: var(--surface-alt); color: var(--ink-300); }
+#cpDonationModal .ck-campo .error-message { margin-top: 0; }
+#cpDonationModal .ck-ajuda { font-size: var(--fs12); color: var(--ink-600); }
+#cpDonationModal .ck-linha { display: flex; gap: 12px; }
+#cpDonationModal .ck-campo--cep { flex: 2 1 0%; }
+#cpDonationModal .ck-campo--numero { flex: 1 1 0%; }
+#cpDonationModal #donor-cpf.invalid ~ .ck-ajuda { display: none; }
+
+#cpDonationModal .ck-marcar { display: flex; cursor: pointer; align-items: center; gap: 10px; font-size: var(--fs14); color: var(--ink-900); }
+#cpDonationModal .ck-marcar input,
+#cpDonationModal .ck-taxa input {
+  width: 20px; height: 20px; flex-shrink: 0; margin: 0; cursor: pointer; accent-color: var(--donate);
+}
+
+#cpDonationModal .ck-taxa {
+  display: flex; cursor: pointer; flex-direction: column; gap: 10px;
+  border: 1px solid rgba(24, 121, 66, .2); border-radius: 16px; padding: 14px; background: rgba(24, 121, 66, .07);
+}
+#cpDonationModal .ck-taxa__topo { display: flex; align-items: flex-start; gap: 10px; }
+#cpDonationModal .ck-taxa__emblema {
+  display: flex; width: 30px; height: 30px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 9999px; background: rgba(24, 121, 66, .15); color: var(--donate);
+}
+#cpDonationModal .ck-taxa__textos { display: flex; flex-direction: column; gap: 4px; }
+#cpDonationModal .ck-taxa__titulo { font-size: var(--fs14); font-weight: 800; line-height: 1.25; color: var(--donate-text); }
+#cpDonationModal .ck-taxa__texto { font-size: var(--fs13); line-height: 1.45; color: var(--ink-600); }
+#cpDonationModal .ck-taxa__marcar { display: flex; align-items: center; gap: 10px; font-size: var(--fs14); font-weight: 800; color: var(--ink-900); }
+#cpDonationModal .ck-taxa__valor { white-space: nowrap; color: var(--donate-text); font-variant-numeric: tabular-nums; }
+
+#cpDonationModal .ck-gerar {
+  display: inline-flex; width: 100%; min-height: clamp(48px, 6.6vh, 56px); align-items: center; justify-content: center; gap: 10px;
+  border-radius: 16px; padding: 0 24px; white-space: nowrap;
+  background: var(--highlight); color: var(--ink-900);
+  font-size: var(--fs15); font-weight: 800; text-transform: uppercase; letter-spacing: .03em;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .1), 0 1px 2px -1px rgba(0, 0, 0, .1);
+}
+#cpDonationModal .ck-gerar:hover { background: var(--highlight-hover); color: var(--ink-900); }
+#cpDonationModal .ck-seguro {
+  display: none; align-items: center; justify-content: center; gap: 6px; margin-top: 8px;
+  font-size: var(--fs12); font-weight: 600; color: var(--ink-600); text-align: center;
+}
+@media (min-height: 620px) { #cpDonationModal .ck-seguro { display: flex; } }
+
+/* Tela baixa (celular no navegador, com a barra dele): a etapa de dados
+   cabe inteira, sem rolar - inclusive a mensal, com CPF e a taxa. */
+@media (max-height: 760px) {
+  #cpDonationModal .ck-head { padding-top: 6px; padding-bottom: 4px; }
+  #cpDonationModal .ck-corpo { padding-top: 6px; padding-bottom: 8px; }
+  #cpDonationModal .ck-form { gap: 8px; }
+  #cpDonationModal .ck-campo { gap: 4px; }
+  #cpDonationModal .ck-campo input { min-height: 42px; border-radius: 14px; }
+  #cpDonationModal .ck-taxa { gap: 8px; padding: 10px 12px; border-radius: 14px; }
+  #cpDonationModal .ck-taxa__emblema { display: none; }
+  #cpDonationModal .ck-taxa__textos { gap: 2px; }
+  #cpDonationModal .ck-taxa__texto { font-size: var(--fs12); line-height: 1.35; }
+  #cpDonationModal .ck-rodape { padding-top: 8px; padding-bottom: max(0.625rem, env(safe-area-inset-bottom)); }
+  #cpDonationModal .ck-gerar { min-height: 46px; }
+  #cpDonationModal .ck-seguro { margin-top: 6px; }
+}
+
+/* gerando */
+#cpDonationModal .ck-gerando { display: none; flex-direction: column; align-items: center; gap: 12px; padding: 40px 0; text-align: center; }
+#stepPix.is-gerando .ck-gerando { display: flex; }
+#stepPix.is-gerando .ck-pilha, #stepPix.is-erro .ck-pilha { display: none; }
+#cpDonationModal .ck-spinner {
+  display: block; width: 50px; height: 50px; border-radius: 9999px;
+  border: 4px solid rgba(40, 37, 35, .1); border-top-color: var(--donate);
+  animation: cpvSpin 1s linear infinite;
+}
+#cpDonationModal .ck-gerando__titulo { font-size: var(--fs15); font-weight: 800; color: var(--ink-900); }
+#cpDonationModal .ck-gerando__texto { font-size: var(--fs13); color: var(--ink-600); }
+
+/* erro */
+#cpDonationModal .pix-erro { display: none; flex-direction: column; align-items: center; gap: 12px; padding: 32px 0; text-align: center; }
+#stepPix.is-erro .pix-erro { display: flex; }
+#cpDonationModal .pix-erro__icone {
+  display: flex; width: 52px; height: 52px; align-items: center; justify-content: center;
+  border-radius: 9999px; background: rgba(191, 5, 33, .1); color: var(--action);
+}
+#cpDonationModal .pix-erro__titulo { font-size: var(--fs16); font-weight: 800; color: var(--ink-900); }
+#cpDonationModal .pix-erro__msg { max-width: 40ch; font-size: var(--fs13); line-height: 1.5; color: var(--ink-600); }
+#cpDonationModal .ck-pilula {
+  display: inline-flex; width: 100%; min-height: 50px; align-items: center; justify-content: center; gap: 8px;
+  margin-top: 4px; border-radius: 9999px; padding: 0 24px; white-space: nowrap;
+  background: var(--donate); color: #fff;
+  font-size: var(--fs15); font-weight: 800; text-transform: uppercase; letter-spacing: .03em;
+}
+#cpDonationModal .ck-pilula:hover { background: var(--donate-hover); color: #fff; }
+/* A chave fixa da campanha, para a doação não se perder quando o gateway falha. */
+#cpDonationModal .pix-erro__chave {
+  display: flex; width: 100%; flex-direction: column; gap: 4px; margin-top: 8px;
+  border: 1px dashed rgba(40, 37, 35, .2); border-radius: 16px; padding: 12px 14px; background: var(--surface-alt);
+}
+#cpDonationModal .pix-erro__chave strong { font-size: var(--fs15); font-weight: 800; color: var(--ink-900); word-break: break-all; }
+#cpDonationModal .pix-erro__recebedor { font-size: var(--fs12); color: var(--ink-600); }
+
+/* Pix */
+#cpDonationModal .ck-pilha { display: flex; flex-direction: column; gap: 12px; }
+#cpDonationModal .ck-cartao {
+  display: flex; flex-direction: column; gap: 12px;
+  border: 1px solid rgba(40, 37, 35, .07); border-radius: 16px; padding: 16px;
+  background: var(--surface); box-shadow: 0 1px 3px rgba(20, 17, 15, .05);
+}
+#cpDonationModal .ck-cartao__titulo { display: flex; align-items: center; gap: 12px; font-size: var(--fs15); font-weight: 800; line-height: 1.25; color: var(--action); }
+#cpDonationModal .ck-cartao__emblema { display: flex; width: 36px; height: 36px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 12px; }
+#cpDonationModal .ck-cartao__emblema--action { background: rgba(191, 5, 33, .1); color: var(--action); }
+#cpDonationModal .ck-cartao__emblema--highlight { background: rgba(244, 188, 75, .25); color: var(--warning); }
+
+#cpDonationModal .ck-resumo { gap: 6px; padding: 14px; font-size: var(--fs14); }
+#cpDonationModal .ck-resumo__linha { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+#cpDonationModal .ck-resumo dt { display: flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink-600); }
+#cpDonationModal .ck-resumo dd { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink-900); }
+#cpDonationModal .ck-resumo__doado { font-size: var(--fs16); }
+#cpDonationModal .ck-resumo__taxa dd { color: var(--donate-text); }
+#cpDonationModal .ck-resumo__total { border-top: 1px solid rgba(40, 37, 35, .1); padding-top: 8px; }
+#cpDonationModal .ck-resumo__total dt { font-weight: 800; color: var(--ink-900); }
+#cpDonationModal .ck-resumo__total dd { font-size: var(--fs19); }
+#cpDonationModal .ck-resumo:not(.tem-taxa) .so-taxa { display: none; }
+#cpDonationModal .ck-ajuda-taxa {
+  display: flex; width: 18px; height: 18px; flex-shrink: 0; align-items: center; justify-content: center;
+  border: 1px solid rgba(40, 37, 35, .2); border-radius: 9999px;
+  font-size: var(--fs11); font-weight: 800; line-height: 1; color: var(--ink-600);
+}
+#cpDonationModal .ck-ajuda-taxa:hover { border-color: var(--action); background: none; color: var(--action); }
+#cpDonationModal .ck-explica { border-radius: 16px; padding: 12px; background: var(--surface-alt); font-size: var(--fs13); line-height: 1.5; color: var(--ink-600); }
+
+#cpDonationModal .pix-mensal-aviso { border: 2px solid rgba(24, 121, 66, .3); border-radius: 16px; padding: 14px; background: rgba(24, 121, 66, .06); }
+#cpDonationModal .pix-mensal-aviso__titulo { font-size: var(--fs13); font-weight: 800; line-height: 1.45; color: var(--ink-900); }
+#cpDonationModal .pix-mensal-aviso__texto { margin-top: 4px; font-size: var(--fs13); line-height: 1.5; color: var(--ink-600); }
+#cpDonationModal :is(.pix-mensal-aviso__texto, .ck-pago__texto) strong { font-weight: 600; color: var(--ink-900); }
+
+#cpDonationModal .pix-copia-box {
+  display: flex; cursor: pointer; flex-direction: column; gap: 4px;
+  border: 1px dashed rgba(40, 37, 35, .2); border-radius: 16px; padding: 12px 14px; background: var(--surface-alt);
+}
+#cpDonationModal .ck-mini { font-size: var(--fs10); font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-600); }
+#cpDonationModal .pix-code-preview {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: var(--fs13); color: var(--ink-900);
+}
+#cpDonationModal .ck-copiar {
+  display: inline-flex; width: 100%; min-height: 52px; align-items: center; justify-content: center; gap: 8px;
+  border-radius: 16px; padding: 0 20px; white-space: nowrap;
+  background: var(--donate); color: #fff;
+  font-size: var(--fs15); font-weight: 800; text-transform: uppercase; letter-spacing: .03em;
+  box-shadow: 0 8px 20px -8px rgba(27, 138, 75, .7);
+}
+#cpDonationModal .ck-copiar:hover { background: var(--donate-hover); color: #fff; }
+#cpDonationModal .ck-copiar:disabled { cursor: not-allowed; opacity: .5; }
+#cpDonationModal .ck-copiar .ck-copiar__ok { display: none; }
+#cpDonationModal .ck-copiar.is-copiado { background: var(--donate-hover); box-shadow: none; }
+#cpDonationModal .ck-copiar.is-copiado .ck-copiar__ok { display: block; }
+#cpDonationModal .ck-copiar.is-copiado .ck-copiar__icone { display: none; }
+#cpDonationModal .ck-aguarda {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  text-align: center; font-size: var(--fs12); font-weight: 600; color: var(--ink-600);
+}
+#cpDonationModal .ck-ping { position: relative; display: flex; width: 8px; height: 8px; flex-shrink: 0; }
+#cpDonationModal .ck-ping::before, #cpDonationModal .ck-ping::after {
+  content: ""; position: absolute; inset: 0; border-radius: 9999px; background: var(--donate);
+}
+#cpDonationModal .ck-ping::before { opacity: .6; animation: cpvPing 1s cubic-bezier(0, 0, .2, 1) infinite; }
+
+#cpDonationModal .pix-steps { display: flex; flex-direction: column; gap: 12px; }
+#cpDonationModal .pix-step { display: flex; gap: 12px; }
+#cpDonationModal .pix-step__num {
+  display: flex; width: 26px; height: 26px; flex-shrink: 0; align-items: center; justify-content: center; margin-top: 2px;
+  border-radius: 9999px; background: var(--action); color: #fff; font-size: var(--fs12); font-weight: 800;
+}
+#cpDonationModal .pix-step__textos { display: flex; min-width: 0; flex-direction: column; }
+#cpDonationModal .pix-step__texto { font-size: var(--fs14); line-height: 1.45; color: var(--ink-900); }
+#cpDonationModal .pix-step__texto strong { font-weight: 800; color: var(--action); }
+
+#cpDonationModal .ck-qr { gap: 10px; }
+#cpDonationModal .ck-qr__texto { font-size: var(--fs13); line-height: 1.45; color: var(--ink-600); }
+#cpDonationModal .pix-qr-card {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border: 1px dashed rgba(40, 37, 35, .2); border-radius: 16px; padding: 14px; background: var(--surface-alt);
+}
+#cpDonationModal .pix-qr-card img { display: block; width: 200px; height: 200px; max-width: none; background: #fff; }
+#cpDonationModal .qr-loader { display: block; width: 200px; height: 200px; border-radius: 8px; background: rgba(40, 37, 35, .06); animation: cpvPulse 2s cubic-bezier(.4, 0, .6, 1) infinite; }
+#cpDonationModal .small-text { font-size: var(--fs12); font-weight: 600; color: var(--ink-600); text-align: center; }
+#cpDonationModal .small-text:empty { display: none; }
+
+#cpDonationModal .pix-secure-badge {
+  display: flex; align-items: center; gap: 12px; border-radius: 16px; padding: 12px 16px;
+  background: var(--action); color: #fff;
+}
+#cpDonationModal .pix-secure-badge__icon {
+  display: flex; width: 36px; height: 36px; flex-shrink: 0; align-items: center; justify-content: center;
+  border-radius: 12px; background: rgba(255, 255, 255, .15);
+}
+#cpDonationModal .pix-secure-badge__text { display: flex; min-width: 0; flex: 1 1 0%; flex-direction: column; }
+#cpDonationModal .pix-secure-badge__text strong { font-size: var(--fs14); font-weight: 800; line-height: 1.25; }
+#cpDonationModal .pix-secure-badge__text span { font-size: var(--fs12); line-height: 1.25; color: rgba(255, 255, 255, .75); }
+#cpDonationModal .pix-secure-badge__pill {
+  display: inline-flex; flex-shrink: 0; align-items: center; gap: 6px; white-space: nowrap;
+  border-radius: 9999px; padding: 4px 10px; background: var(--highlight); color: var(--ink-900);
+  font-size: var(--fs12); font-weight: 800;
+}
+
+/* confirmação */
+#cpDonationModal .ck-pago { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 32px 0; text-align: center; }
+#cpDonationModal .ck-pago__icone {
+  display: flex; width: 64px; height: 64px; align-items: center; justify-content: center;
+  border-radius: 9999px; background: rgba(24, 121, 66, .1); color: var(--donate);
+}
+#cpDonationModal .ck-pago__titulo { font-size: var(--fs19); font-weight: 800; color: var(--ink-900); }
+#cpDonationModal .ck-pago__texto { max-width: 40ch; font-size: var(--fs14); line-height: 1.55; color: var(--ink-600); }
+#cpDonationModal .ck-pago__nota { max-width: 40ch; font-size: var(--fs13); line-height: 1.55; color: var(--ink-600); }
+#cpDonationModal .ck-pago__nota strong { font-weight: 600; color: var(--ink-900); }
+#cpDonationModal .ck-pago__duvida { margin-top: 4px; font-size: var(--fs12); font-weight: 600; color: var(--ink-600); }
+#cpDonationModal .ck-whatsapp {
+  display: inline-flex; width: 100%; min-height: 50px; align-items: center; justify-content: center; gap: 8px;
+  border-radius: 9999px; padding: 0 24px; background: #25d366; color: #fff; text-decoration: none;
+  font-size: var(--fs15); font-weight: 800;
+}
+#cpDonationModal .ck-whatsapp:hover { background: #1fb955; color: #fff; }
+#cpDonationModal .ck-nova {
+  display: inline-flex; width: 100%; min-height: 50px; align-items: center; justify-content: center;
+  border: 1px solid rgba(40, 37, 35, .12); border-radius: 9999px; padding: 0 24px;
+  background: var(--surface); color: var(--ink-900); font-size: var(--fs15); font-weight: 800;
+}
+#cpDonationModal .ck-nova:hover { background: var(--surface-alt); color: var(--ink-900); }
+
+@media (prefers-reduced-motion: reduce) {
+  #cpDonationModal *, #cpDonationModal *::before, #cpDonationModal *::after {
+    animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important;
+  }
+}
+27:["$","div",null,{"id":"cpDonationModal","role":"dialog","aria-modal":"true","aria-labelledby":"cpModalTitle","data-etapa":"step1","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$3f"}}],"$L40","$L41"]}]
+28:["$","style",null,{"dangerouslySetInnerHTML":{"__html":".grecaptcha-badge{display:none!important}"}}]
+42:I[77866,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+43:I[41220,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+44:I[97235,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"default"]
+45:I[51342,["/_next/static/chunks/2of23_nd2tj3z.js","/_next/static/chunks/3bs5cu_fwuzw4.js"],"ContatoTexto"]
+2e:["$","div",null,{"className":"cj-hero-ctas","children":[["$","div",null,{"className":"cj-hero-btns","children":[["$","$L3d",null,{"freq":"mensal","className":"cj-btn cj-btn-action cj-btn-mensal cj-onda","children":[["$","span",null,{"className":"cj-selo-rec","aria-hidden":"true","children":"Recomendado"}],["$","svg",null,{"width":17,"height":17,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":[["$","ellipse",null,{"cx":"7","cy":"8.2","rx":"2.1","ry":"2.7"}],["$","ellipse",null,{"cx":"12","cy":"6.4","rx":"2.1","ry":"2.8"}],["$","ellipse",null,{"cx":"17","cy":"8.2","rx":"2.1","ry":"2.7"}],["$","ellipse",null,{"cx":"19.6","cy":"13.2","rx":"1.9","ry":"2.3"}],["$","ellipse",null,{"cx":"4.4","cy":"13.2","rx":"1.9","ry":"2.3"}],["$","path",null,{"d":"M12 12.2c2.8 0 5.2 2 5.2 4.4 0 2-1.6 3.2-3.4 3.2-.8 0-1.3-.3-1.8-.3s-1 .3-1.8.3c-1.8 0-3.4-1.2-3.4-3.2 0-2.4 2.4-4.4 5.2-4.4Z"}]]}],"Quero ajudar todo mês"]}],["$","$L3d",null,{"className":"cj-btn cj-btn-donate","children":[["$","svg",null,{"width":17,"height":17,"viewBox":"0 0 24 24","fill":"currentColor","stroke":"none","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"}]}],"Quero ajudar agora"]}]]}],["$","span",null,{"className":"cj-hero-selo","children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"}],["$","path",null,{"d":"m9 12 2 2 4-4"}]]}],"Projeto 100% seguro e verificado"]}]]}]
+2f:["$","section",null,{"className":"cj-prova","children":["$","div",null,{"className":"cj-container","children":[["$","p",null,{"className":"cj-prova-titulo","children":"Salve nossos animais!"}],["$","ul",null,{"children":[["$","li","CNPJ verificado",{"children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"}],["$","path",null,{"d":"m9 12 2 2 4-4"}]]}],"CNPJ verificado"]}],["$","li","Ração, remédio e veterinário",{"children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M2.5 12.5h19"}],["$","path",null,{"d":"M3.2 12.5a8.8 8.8 0 0 0 17.6 0"}],["$","path",null,{"d":"M12 12.5V7"}],["$","path",null,{"d":"M9 8.2c0-1.4.9-2.6 2-2.9"}],["$","path",null,{"d":"M15 8.2c0-1.4-.9-2.6-2-2.9"}]]}],"Ração, remédio e veterinário"]}],["$","li","Doação via Pix",{"children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 16 16","fill":"currentColor","aria-hidden":"true","focusable":false,"children":[["$","path",null,{"d":"M11.917 11.71a2.046 2.046 0 0 1-1.454-.602l-2.1-2.1a.4.4 0 0 0-.551 0l-2.108 2.108a2.044 2.044 0 0 1-1.454.602h-.414l2.66 2.66c.83.83 2.177.83 3.007 0l2.667-2.668h-.253zM4.25 4.282c.55 0 1.066.214 1.454.602l2.108 2.108a.39.39 0 0 0 .552 0l2.1-2.1a2.044 2.044 0 0 1 1.453-.602h.253L9.503 1.623a2.127 2.127 0 0 0-3.007 0l-2.66 2.66h.414z"}],["$","path",null,{"d":"m14.377 6.496-1.612-1.612a.307.307 0 0 1-.114.023h-.733c-.379 0-.75.154-1.017.422l-2.1 2.1a1.005 1.005 0 0 1-1.425 0L5.268 5.32a1.448 1.448 0 0 0-1.018-.422h-.9a.306.306 0 0 1-.109-.021L1.623 6.496c-.83.83-.83 2.177 0 3.008l1.618 1.618a.305.305 0 0 1 .108-.022h.901c.38 0 .75-.153 1.018-.421L7.375 8.57a1.034 1.034 0 0 1 1.426 0l2.1 2.1c.267.268.638.421 1.017.421h.733c.04 0 .079.01.114.024l1.612-1.612c.83-.83.83-2.178 0-3.008z"}]]}],"Doação via Pix"]}],["$","li","Atendimento no WhatsApp",{"children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":["$","path",null,{"d":"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.65-1.24-1.46-1.38-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.24.25-.41.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"}]}],"Atendimento no WhatsApp"]}]]}]]}]}]
+30:["$","section",null,{"className":"cj-section","id":"sobre","children":["$","div",null,{"className":"cj-container cj-container-largo","children":["$","div",null,{"className":"cj-historia","children":[["$","p",null,{"className":"cj-eyebrow","children":"Quem é a Estrela"}],["$","h2",null,{"className":"cj-h2","children":"Uma protetora. Uma missão. 186 vidas que dependem da sua ajuda."}],["$","$L42",null,{"photos":[{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/Estrela-1.webp","alt":"Estrela, fundadora do Lar Estrela do Mar, sorrindo com um filhote resgatado no colo","width":800,"height":731,"focusY":30},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/Estrela-2.webp","alt":"Estrela abraçada a um cão preto, ao lado de uma casinha de cachorro","width":783,"height":765,"focusY":30},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/Estrela-3.webp","alt":"Estrela sorrindo e mostrando um biscoito decorado com a frase “Parabéns! Amamos você”","width":861,"height":732,"focusY":30},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/Estrela-4.webp","alt":"Estrela encostando o rosto no focinho de um filhote que segura no colo","width":785,"height":744,"focusY":30}],"label":"Estrela"}],["$","div",null,{"className":"cj-historia-texto","children":[["$","p",null,{"children":["Meu nome é ",["$","strong",null,{"children":"Estrela, sou professora da educação infantil"}]," em Santa Luzia, Minas Gerais. Junto com minha amiga Simone, cuido de mais de ",["$","strong",null,{"children":"186 animais resgatados"}],": 93 gatos e 119 cães."]}],["$","p",null,{"children":["Tudo começou em 2018, quando minha filha me pediu para resgatar o ",["$","strong",null,{"children":"Tobby"}],", um cãozinho muito doente na frente da escola. Paguei o tratamento do meu próprio bolso e, ao ver aquela vida se transformar, entendi qual era a minha missão: ",["$","strong",null,{"children":"cuidar dos indefesos."}]]}],["$","p",null,{"children":["Eu literalmente trabalho para cachorro: a maior parte da minha renda vai para os animais. Deixei meus sonhos de lado, mas, não deixando nada faltar para eles, ",["$","strong",null,{"children":"me sinto completa."}]]}]]}],["$","blockquote",null,{"className":"cj-citacao","children":"Uma dívida que não para de crescer: aluguei duas casas, banquei lares temporários e resgatei animal atrás de animal. Um empréstimo de R$ 4 mil já virou uma dívida de mais de R$ 30 mil, além do custo de R$ 10 mil mensais para manter o abrigo."}],["$","div",null,{"className":"cj-historia-texto","children":[["$","p",null,{"children":["Há mais de 8 anos acordo às 4 da manhã e me divido entre o abrigo e a escola, o dia inteiro, todos os dias. ",["$","strong",null,{"children":"Estou exausta, mas não desisto."}]]}],["$","p",null,{"children":["$","strong",null,{"children":"Sozinha, eu não consigo. É por isso que preciso de você."}]}]]}]]}]}]}]
+31:["$","section",null,{"className":"cj-pix","id":"pix-direto","children":["$","div",null,{"className":"cj-container cj-stack","children":[["$","div",null,{"className":"cj-pix-head","children":[["$","p",null,{"className":"cj-eyebrow","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 16 16","fill":"currentColor","aria-hidden":"true","focusable":false,"children":[["$","path",null,{"d":"M11.917 11.71a2.046 2.046 0 0 1-1.454-.602l-2.1-2.1a.4.4 0 0 0-.551 0l-2.108 2.108a2.044 2.044 0 0 1-1.454.602h-.414l2.66 2.66c.83.83 2.177.83 3.007 0l2.667-2.668h-.253zM4.25 4.282c.55 0 1.066.214 1.454.602l2.108 2.108a.39.39 0 0 0 .552 0l2.1-2.1a2.044 2.044 0 0 1 1.453-.602h.253L9.503 1.623a2.127 2.127 0 0 0-3.007 0l-2.66 2.66h.414z"}],["$","path",null,{"d":"m14.377 6.496-1.612-1.612a.307.307 0 0 1-.114.023h-.733c-.379 0-.75.154-1.017.422l-2.1 2.1a1.005 1.005 0 0 1-1.425 0L5.268 5.32a1.448 1.448 0 0 0-1.018-.422h-.9a.306.306 0 0 1-.109-.021L1.623 6.496c-.83.83-.83 2.177 0 3.008l1.618 1.618a.305.305 0 0 1 .108-.022h.901c.38 0 .75-.153 1.018-.421L7.375 8.57a1.034 1.034 0 0 1 1.426 0l2.1 2.1c.267.268.638.421 1.017.421h.733c.04 0 .079.01.114.024l1.612-1.612c.83-.83.83-2.178 0-3.008z"}]]}],"Pix direto"]}],["$","h2",null,{"className":"cj-h2","children":"Prefere doar direto pelo Pix?"}],["$","p",null,{"children":"Você pode contribuir diretamente pelo aplicativo do seu banco, no valor que quiser."}]]}],["$","div",null,{"className":"cj-pix-card","children":[["$","div",null,{"className":"cj-pix-chave","children":[["$","span",null,{"className":"is-rotulo","children":["Chave ","E-mail"]}],["$","span",null,{"className":"is-chave","children":"doarlarestreladomar@gmail.com"}],["$","span",null,{"className":"is-recebedor","children":["Recebedor: ",["$","strong",null,{"children":"Rede Amigo Animal"}]]}]]}],["$","$L3e",null,{"className":"cj-btn cj-btn-donate","copiedClassName":"is-copiado"}]]}],["$","ol",null,{"className":"cj-pix-passos","children":[["$","li","Copie a chave acima.",{"children":[["$","span",null,{"children":1}],["$","p",null,{"children":"Copie a chave acima."}]]}],["$","li","Abra o aplicativo do seu banco e escolha Pix.",{"children":[["$","span",null,{"children":2}],["$","p",null,{"children":"Abra o aplicativo do seu banco e escolha Pix."}]]}],["$","li","Cole a chave, confira o recebedor e conclua a doação.",{"children":[["$","span",null,{"children":3}],["$","p",null,{"children":"Cole a chave, confira o recebedor e conclua a doação."}]]}]]}]]}]}]
+32:["$","section",null,{"className":"cj-section cj-alt","id":"realidade-abrigo","children":["$","div",null,{"className":"cj-container cj-container-largo","children":["$","div",null,{"className":"cj-historia","children":[["$","p",null,{"className":"cj-eyebrow","children":"Lar Estrela do Mar"}],["$","h2",null,{"className":"cj-h2","children":"A realidade do abrigo"}],["$","$L42",null,{"photos":[{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-1.webp","alt":"Cães resgatados no corredor de um dos abrigos do Lar Estrela do Mar, perto de um portão de grade","width":863,"height":850},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-2.webp","alt":"Vários cães disputando espaço dentro de um cômodo apertado do Lar Estrela do Mar","width":789,"height":776},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-3.webp","alt":"Cadela resgatada muito magra, com as costelas à mostra e a pata ferida","width":863,"height":961},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-4.webp","alt":"Gatinhos resgatados deitados juntos sobre um cobertor","width":641,"height":621},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-5.webp","alt":"Cão de orelhas grandes, sorrindo, ao lado de potes de água no abrigo","width":742,"height":642},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-6.webp","alt":"Três cães resgatados juntos em um canto do abrigo","width":742,"height":642},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-7.webp","alt":"Cão em recuperação após cirurgia no rosto, com curativo no focinho e pontos acima do olho","width":863,"height":687},{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-8.webp","alt":"Estrela no abrigo, rodeada de cães, conversando com uma moradora","width":789,"height":786}],"label":"Lar Estrela do Mar"}]]}]}]}]
+33:["$","section",null,{"className":"cj-section cj-doar","id":"como-ajudar","children":[["$","div",null,{"aria-hidden":"true","className":"cj-doar-fundo","children":["$","$L43",null,{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/lar-1.webp"}]}],["$","div",null,{"className":"cj-container","children":[["$","div",null,{"className":"cj-head is-center","children":["$","div",null,{"className":"cj-head-titles","children":[["$","p",null,{"className":"cj-eyebrow","children":"Como ajudar"}],["$","h2",null,{"className":"cj-h2","children":"Cada doação é a diferença entre um animal ter ou não ter uma chance"}]]}]}],["$","div",null,{"className":"cj-compara","children":[["$","div",null,{"className":"cj-compara-card","children":[["$","h3",null,{"children":[["$","span",null,{"children":["$","svg",null,{"width":14,"height":14,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M18 6 6 18"}],["$","path",null,{"d":"m6 6 12 12"}]]}]}],"Sem apoio"]}],["$","ul",null,{"children":[["$","li","A ração acaba antes do fim do mês e os animais passam fome.",{"children":"A ração acaba antes do fim do mês e os animais passam fome."}],["$","li","Doenças avançam porque não há dinheiro para tratamento.",{"children":"Doenças avançam porque não há dinheiro para tratamento."}],["$","li","Abrigos fecham as portas e os animais voltam para as ruas.",{"children":"Abrigos fecham as portas e os animais voltam para as ruas."}]]}]]}],["$","div",null,{"className":"cj-compara-card is-com","children":[["$","h3",null,{"children":[["$","span",null,{"children":["$","svg",null,{"width":14,"height":14,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"m5 13 4 4L19 7"}]}]}],"Com você"]}],["$","ul",null,{"children":[["$","li","Nenhum animal dorme com fome ou sem cuidado.",{"children":"Nenhum animal dorme com fome ou sem cuidado."}],["$","li","Tratamentos e cirurgias acontecem quando os animais mais precisam.",{"children":"Tratamentos e cirurgias acontecem quando os animais mais precisam."}],["$","li","Os abrigos ficam de pé e cada vida tem um lar.",{"children":"Os abrigos ficam de pé e cada vida tem um lar."}]]}]]}]]}],["$","div",null,{"className":"cj-doar-fecho","children":[["$","p",null,{"children":"Cada doação, por menor que seja, é a diferença entre um animal ter ou não ter uma chance. A Estrela não consegue fazer isso sozinha."}],["$","$L3d",null,{"freq":"unica","className":"cj-btn cj-btn-donate","children":[["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"currentColor","stroke":"none","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"}]}],"Quero ajudar agora"]}],["$","p",null,{"className":"cj-seal","children":[["$","svg",null,{"width":14,"height":14,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"}],["$","path",null,{"d":"m9 12 2 2 4-4"}]]}],"Doação segura · Pix na hora · CNPJ verificado"]}]]}]]}]]}]
+34:["$","section",null,{"className":"cj-section cj-alt cj-funciona","id":"como-funciona","children":["$","div",null,{"className":"cj-container","children":[["$","div",null,{"className":"cj-head is-center","children":[["$","p",null,{"className":"cj-eyebrow cj-rule","children":"Como funciona"}],["$","h2",null,{"className":"cj-h2","children":"Três passos, menos de um minuto"}],["$","p",null,{"className":"cj-pilula","children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"}],["$","path",null,{"d":"m9 12 2 2 4-4"}]]}],"Doação 100% segura"]}]]}],["$","ol",null,{"className":"cj-passos","children":[["$","li","Você escolhe quanto doar",{"children":[["$","span",null,{"className":"cj-passo-icone","children":[["$","svg",null,{"width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M2.5 12.5h19"}],["$","path",null,{"d":"M3.2 12.5a8.8 8.8 0 0 0 17.6 0"}],["$","path",null,{"d":"M12 12.5V7"}],["$","path",null,{"d":"M9 8.2c0-1.4.9-2.6 2-2.9"}],["$","path",null,{"d":"M15 8.2c0-1.4-.9-2.6-2-2.9"}]]}],["$","span",null,{"aria-hidden":"true","children":1}]]}],["$","div",null,{"children":[["$","h3",null,{"children":"Você escolhe quanto doar"}],["$","p",null,{"children":"Escolha um dos valores ou digite o que o seu coração mandar, a partir de R$ 10."}]]}]]}],["$","li","Faz o pagamento via Pix",{"children":[["$","span",null,{"className":"cj-passo-icone","children":[["$","svg",null,{"width":24,"height":24,"viewBox":"0 0 16 16","fill":"currentColor","aria-hidden":"true","focusable":false,"children":[["$","path",null,{"d":"M11.917 11.71a2.046 2.046 0 0 1-1.454-.602l-2.1-2.1a.4.4 0 0 0-.551 0l-2.108 2.108a2.044 2.044 0 0 1-1.454.602h-.414l2.66 2.66c.83.83 2.177.83 3.007 0l2.667-2.668h-.253zM4.25 4.282c.55 0 1.066.214 1.454.602l2.108 2.108a.39.39 0 0 0 .552 0l2.1-2.1a2.044 2.044 0 0 1 1.453-.602h.253L9.503 1.623a2.127 2.127 0 0 0-3.007 0l-2.66 2.66h.414z"}],["$","path",null,{"d":"m14.377 6.496-1.612-1.612a.307.307 0 0 1-.114.023h-.733c-.379 0-.75.154-1.017.422l-2.1 2.1a1.005 1.005 0 0 1-1.425 0L5.268 5.32a1.448 1.448 0 0 0-1.018-.422h-.9a.306.306 0 0 1-.109-.021L1.623 6.496c-.83.83-.83 2.177 0 3.008l1.618 1.618a.305.305 0 0 1 .108-.022h.901c.38 0 .75-.153 1.018-.421L7.375 8.57a1.034 1.034 0 0 1 1.426 0l2.1 2.1c.267.268.638.421 1.017.421h.733c.04 0 .079.01.114.024l1.612-1.612c.83-.83.83-2.178 0-3.008z"}]]}],["$","span",null,{"aria-hidden":"true","children":2}]]}],["$","div",null,{"children":[["$","h3",null,{"children":"Faz o pagamento via Pix"}],["$","p",null,{"children":"O código é gerado na hora, sem sair desta página. Pagamento rápido e seguro, com o apoio da Rede Amigo Animal."}]]}]]}],["$","li","A ajuda chega ao Lar Estrela do Mar",{"children":[["$","span",null,{"className":"cj-passo-icone","children":[["$","svg",null,{"width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"}]}],["$","span",null,{"aria-hidden":"true","children":3}]]}],["$","div",null,{"children":[["$","h3",null,{"children":"A ajuda chega ao Lar Estrela do Mar"}],["$","p",null,{"children":"A doação vira ração, remédio e veterinário para os 186 animais que a Estrela cuida em Santa Luzia (MG)."}]]}]]}]]}]]}]}]
+35:["$","section",null,{"className":"cj-section","id":"transparencia","children":["$","div",null,{"className":"cj-container cj-stack","children":[["$","div",null,{"className":"cj-head","children":[["$","div",null,{"className":"cj-head-titles","children":[["$","p",null,{"className":"cj-eyebrow","children":"Transparência"}],["$","h2",null,{"className":"cj-h2","children":"Para onde vai cada real"}]]}],["$","p",null,{"className":"cj-lead","children":"Manter mais de 186 animais seguros exige alimentação, atendimento veterinário e uma estrutura que funciona todos os dias."}]]}],["$","p",null,{"className":"cj-tabela-rotulo","children":"Custos mensais"}],["$","div",null,{"className":"cj-tabela","children":["$","table",null,{"children":[["$","caption",null,{"className":"cj-sr","children":"Custos mensais do Lar Estrela do Mar"}],["$","tbody",null,{"children":[[["$","tr","Ração para os animais",{"children":[["$","th",null,{"scope":"row","children":["$","span",null,{"style":{"--dot":"var(--cj-action)"},"children":"Ração para os animais"}]}],["$","td",null,{"children":"R$ 2.640,58"}]]}],["$","tr","Consultas e cirurgias",{"children":[["$","th",null,{"scope":"row","children":["$","span",null,{"style":{"--dot":"var(--cj-warning)"},"children":"Consultas e cirurgias"}]}],["$","td",null,{"children":"R$ 3.467,61"}]]}],["$","tr","Aluguel dos abrigos",{"children":[["$","th",null,{"scope":"row","children":["$","span",null,{"style":{"--dot":"var(--cj-donate)"},"children":"Aluguel dos abrigos"}]}],["$","td",null,{"children":"R$ 2.751,32"}]]}],["$","tr","Medicamentos",{"children":[["$","th",null,{"scope":"row","children":["$","span",null,{"style":{"--dot":"var(--cj-progress)"},"children":"Medicamentos"}]}],["$","td",null,{"children":"R$ 2.486,17"}]]}],["$","tr","Luz, água e estrutura",{"children":[["$","th",null,{"scope":"row","children":["$","span",null,{"style":{"--dot":"var(--cj-ink-300)"},"children":"Luz, água e estrutura"}]}],["$","td",null,{"children":"R$ 2.146,30"}]]}]],["$","tr",null,{"className":"is-total","children":[["$","th",null,{"scope":"row","children":"Total necessário por mês"}],["$","td",null,{"children":"R$ 13.491,98"}]]}]]}]]}]}],["$","p",null,{"className":"cj-tabela-rotulo","children":"Dívidas a pagar"}],["$","div",null,{"className":"cj-tabela","children":["$","table",null,{"children":[["$","caption",null,{"className":"cj-sr","children":"Dívidas do Lar Estrela do Mar"}],["$","tbody",null,{"children":["$","tr",null,{"className":"is-total","children":[["$","th",null,{"scope":"row","children":"Empréstimos e dívidas acumuladas"}],["$","td",null,{"children":"R$ 30.249,55"}]]}]}]]}]}],["$","ul",null,{"className":"cj-numeros","children":[["$","li","vidas acolhidas",{"children":[["$","$L44",null,{"className":"is-valor","valor":212,"prefixo":"+"}],["$","span",null,{"className":"is-rotulo","children":"vidas acolhidas"}],["$","span",null,{"className":"is-nota","children":"119 cães e 93 gatos no abrigo que a Estrela cuida."}]]}],["$","li","anos de resgates",{"children":[["$","$L44",null,{"className":"is-valor","valor":8,"prefixo":"+"}],["$","span",null,{"className":"is-rotulo","children":"anos de resgates"}],["$","span",null,{"className":"is-nota","children":"Desde o Tobby, em 2018."}]]}]]}]]}]}]
+36:["$","section",null,{"className":"cj-section cj-alt","id":"atualizacoes","children":["$","div",null,{"className":"cj-container cj-stack","style":{"gap":24},"children":[["$","div",null,{"className":"cj-head","children":[["$","div",null,{"className":"cj-head-row","children":[["$","span",null,{"className":"cj-head-icon","children":["$","svg",null,{"width":22,"height":22,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}]}],["$","div",null,{"className":"cj-head-titles","children":[["$","p",null,{"className":"cj-eyebrow","children":"Atualizações"}],["$","h2",null,{"className":"cj-h2","children":"O que aconteceu até aqui"}]]}]]}],["$","p",null,{"className":"cj-lead","children":"A campanha não começou hoje. Esta é a linha do tempo da Estrela como ela é."}]]}],["$","ol",null,{"className":"cj-linha","children":[["$","li","A história da Estrela chegou à internet",{"children":[["$","span",null,{"aria-hidden":"true","className":"cj-linha-marca is-agora"}],["$","p",null,{"className":"is-data","children":"Jul 2026 · Campanha lançada"}],["$","h3",null,{"children":"A história da Estrela chegou à internet"}],["$","p",null,{"children":["A rotina de quem acorda às 4 da manhã para cuidar de 186 animais começou a circular, mas ainda muito longe do necessário para manter o Lar Estrela do Mar de pé. ",["$","strong",null,{"children":"Sua ajuda faz diferença."}]]}]]}],["$","li","Um empréstimo de R$ 4 mil virou uma dívida de R$ 30 mil",{"children":[["$","span",null,{"aria-hidden":"true","className":"cj-linha-marca "}],"$undefined",["$","h3",null,{"children":"Um empréstimo de R$ 4 mil virou uma dívida de R$ 30 mil"}],["$","p",null,{"children":["Entre aluguel de duas casas, lares temporários e resgates, os empréstimos consignados se acumularam. Hoje são mais de ",["$","strong",null,{"children":"R$ 30.249,55 em dívidas"}],", além dos R$ 10 mil mensais para manter o abrigo."]}]]}],["$","li","8 anos acordando às 4 da manhã",{"children":[["$","span",null,{"aria-hidden":"true","className":"cj-linha-marca "}],"$undefined",["$","h3",null,{"children":"8 anos acordando às 4 da manhã"}],["$","p",null,{"children":"Há mais de 8 anos Estrela se divide entre o abrigo e a sala de aula, todos os dias, sem folga. A maior parte da sua renda como professora vai direto para ração, remédio e veterinário."}]]}],["$","li","O resgate do Tobby mudou tudo",{"children":[["$","span",null,{"aria-hidden":"true","className":"cj-linha-marca is-aberto"}],["$","p",null,{"className":"is-data","children":"2018 · O começo de tudo"}],["$","h3",null,{"children":"O resgate do Tobby mudou tudo"}],["$","p",null,{"children":"A pedido da filha, Estrela resgatou o Tobby, um cãozinho muito doente, e pagou o tratamento do próprio bolso. Ali nasceu a missão que hoje sustenta 186 vidas."}]]}]]}]]}]}]
+37:["$","section",null,{"className":"cj-section cj-alt cj-documentacao","id":"documentacao","children":["$","div",null,{"className":"cj-container cj-stack","children":[["$","div",null,{"className":"cj-head is-center","children":[["$","div",null,{"className":"cj-head-titles","children":[["$","p",null,{"className":"cj-eyebrow","children":"Documentação"}],["$","h2",null,{"className":"cj-h2","children":"Antes de doar, confira quem está por trás da campanha"}]]}],["$","p",null,{"className":"cj-lead","children":"Transparência também significa facilitar o acesso às informações da organização que recebe as doações."}]]}],["$","div",null,{"className":"cj-doc","children":[["$","div",null,{"className":"cj-doc-topo","children":[["$","span",null,{"className":"is-titulo","children":["Cartão CNPJ · ","Lar de Animais Estrela do Mar"]}],["$","span",null,{"className":"is-sub","children":"Documento oficial da Receita Federal"}],["$","span",null,{"className":"is-cnpj","children":["CNPJ ","44.555.666/0001-81"]}]]}],["$","a",null,{"className":"cj-doc-preview","href":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/cartao-cnpj-estrela-do-mar.webp","target":"_blank","rel":"noopener","aria-label":"Ver documento do cartão CNPJ","children":["$","img",null,{"src":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/cartao-cnpj-estrela-do-mar.webp","alt":"Cartão CNPJ Lar de Animais Estrela do Mar","width":"1163","height":"1171","loading":"lazy","decoding":"async"}]}],["$","a",null,{"className":"cj-doc-link","href":"/_ext/larestreladomar.org/wp-content/uploads/2026/07/cartao-cnpj-estrela-do-mar.webp","target":"_blank","rel":"noopener","children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7Z"}],["$","path",null,{"d":"M14 2v5h5"}]]}],"Ver documento"]}]]}],["$","div",null,{"className":"cj-canais","children":[["$","$L3c",null,{"campo":"whatsappHref","className":"cj-canal","target":"_blank","rel":"noopener","children":[["$","span",null,{"className":"is-tipo","children":[["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":["$","path",null,{"d":"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.65-1.24-1.46-1.38-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.24.25-.41.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"}]}],"WhatsApp"]}],["$","span",null,{"className":"is-valor","children":["$","$L45",null,{"campo":"whatsappDisplay"}]}],["$","span",null,{"className":"is-nota","children":"Fale diretamente com nossa equipe."}],["$","span",null,{"className":"is-acao","children":"Falar no WhatsApp"}]]}],["$","$L3c",null,{"campo":"email","prefixo":"mailto:","className":"cj-canal","children":[["$","span",null,{"className":"is-tipo","children":[["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"14","rx":"2"}],["$","path",null,{"d":"m3 7 9 6 9-6"}]]}],"E-mail"]}],["$","span",null,{"className":"is-valor","children":["$","$L45",null,{"campo":"email"}]}],["$","span",null,{"className":"is-nota","children":"Dúvidas, informações e prestação de contas."}],["$","span",null,{"className":"is-acao","children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$L46","$L47"]}],"Enviar e-mail"]}]]}],"$L48"]}]]}]}]
+38:["$","section",null,{"className":"cj-section","id":"faq","children":["$","div",null,{"className":"cj-container cj-stack","children":[["$","div",null,{"className":"cj-head is-center","children":[["$","div",null,{"className":"cj-head-titles","children":[["$","p",null,{"className":"cj-eyebrow","children":"Dúvidas frequentes"}],["$","h2",null,{"className":"cj-h2","children":"Perguntas e respostas"}]]}],["$","p",null,{"className":"cj-lead","children":"Tire suas dúvidas sobre a campanha e sobre as doações."}]]}],["$","div",null,{"className":"cj-faq-lista","children":[["$","details","A doação é segura?",{"className":"ln-faq-item","children":[["$","summary",null,{"children":[["$","span",null,{"children":"A doação é segura?"}],["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"m6 9 6 6 6-6"}]}]]}],["$","div",null,{"className":"ln-faq-answer","children":["Sim. Nossos sites são seguros e verificados, com apoio da"," ",["$","a",null,{"href":"https://redeamigoanimal.org/ptbr#sobre","target":"_blank","rel":"noopener","children":"Rede Amigo Animal"}],", ativa e verificada, que dá suporte ao Lar Estrela do Mar. O Pix usa criptografia de ponta e nenhum dado bancário é armazenado."]}]]}],["$","details","Existe valor mínimo?",{"className":"ln-faq-item","children":[["$","summary",null,{"children":[["$","span",null,{"children":"Existe valor mínimo?"}],["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"m6 9 6 6 6-6"}]}]]}],["$","div",null,{"className":"ln-faq-answer","children":[["$","strong",null,{"children":"Qualquer valor é bem-vindo."}]," Toda ajuda mantém vivas as mais de 186 vidas que dependem da Estrela."]}]]}],["$","details","O Lar Estrela do Mar tem CNPJ?",{"className":"ln-faq-item","children":[["$","summary",null,{"children":[["$","span",null,{"children":"O Lar Estrela do Mar tem CNPJ?"}],["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"m6 9 6 6 6-6"}]}]]}],["$","div",null,{"className":"ln-faq-answer","children":["Sim. O Lar Estrela do Mar tem ",["$","strong",null,{"children":["CNPJ próprio (","44.555.666/0001-81",")"]}],", com o cartão oficial disponível na seção de ",["$","a",null,{"href":"#documentacao","children":"Documentação"}],". O Pix continua sendo processado com o apoio da Rede Amigo Animal, que garante segurança e rastreabilidade das doações."]}]]}],["$","details","Quem é a Rede Amigo Animal?",{"className":"ln-faq-item","children":[["$","summary",null,{"children":[["$","span",null,{"children":"Quem é a Rede Amigo Animal?"}],["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"m6 9 6 6 6-6"}]}]]}],["$","div",null,{"className":"ln-faq-answer","children":["Organização brasileira de proteção animal que apoia protetoras independentes como a Estrela. É ela quem recebe as doações e faz o repasse com rastreabilidade."," ",["$","a",null,{"href":"https://redeamigoanimal.org/ptbr#sobre","target":"_blank","rel":"noopener","children":"Saiba mais."}]]}]]}],["$","details","Posso cancelar uma doação recorrente?",{"className":"ln-faq-item","children":[["$","summary",null,{"children":[["$","span",null,{"children":"Posso cancelar uma doação recorrente?"}],["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"m6 9 6 6 6-6"}]}]]}],["$","div",null,{"className":"ln-faq-answer","children":["Sim, a qualquer momento."," ",["$","$L3b",null,{"campos":["whatsappDisplay","email"],"children":["Entre em contato pelo nosso WhatsApp, ",["$","strong",null,{"children":["$","$L45",null,{"campo":"whatsappDisplay"}]}],", ou pelo e-mail ",["$","strong",null,{"children":["$","$L45",null,{"campo":"email"}]}],"."]}],["$","$L3b",null,{"campos":["whatsappDisplay"],"sem":["email"],"children":["Entre em contato pelo nosso WhatsApp, ","$L49","."]}],"$L4a","$L4b"," ","O cancelamento é imediato."]}]]}]]}],"$L4c"]}]}]
+39:["$","section",null,{"className":"cj-section cj-final","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"\n  .cj-final .cj-final-btns .cj-btn-outline-donate:hover { border: 2px solid #187942; }\n"}}],["$","div",null,{"className":"cj-container","children":[["$","h2",null,{"children":"Sua doação hoje mantém mais de 186 animais vivos. Ajude agora!"}],["$","div",null,{"className":"cj-final-btns","children":[["$","$L3d",null,{"className":"cj-btn cj-btn-outline-donate","children":["Escolher um valor",["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M5 12h14"}],["$","path",null,{"d":"m13 5 7 7-7 7"}]]}]]}],["$","$L3d",null,{"freq":"mensal","className":"cj-btn cj-btn-action cj-onda","children":[["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":[["$","ellipse",null,{"cx":"7","cy":"8.2","rx":"2.1","ry":"2.7"}],["$","ellipse",null,{"cx":"12","cy":"6.4","rx":"2.1","ry":"2.8"}],["$","ellipse",null,{"cx":"17","cy":"8.2","rx":"2.1","ry":"2.7"}],["$","ellipse",null,{"cx":"19.6","cy":"13.2","rx":"1.9","ry":"2.3"}],["$","ellipse",null,{"cx":"4.4","cy":"13.2","rx":"1.9","ry":"2.3"}],["$","path",null,{"d":"M12 12.2c2.8 0 5.2 2 5.2 4.4 0 2-1.6 3.2-3.4 3.2-.8 0-1.3-.3-1.8-.3s-1 .3-1.8.3c-1.8 0-3.4-1.2-3.4-3.2 0-2.4 2.4-4.4 5.2-4.4Z"}]]}],"Quero ajudar todo mês"]}]]}],["$","p",null,{"className":"cj-seal","children":[["$","svg",null,{"width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"}],["$","path",null,{"d":"m9 12 2 2 4-4"}]]}],"Doação segura · CNPJ verificado"]}]]}]]}]
+40:["$","div",null,{"className":"cp-modal-overlay","id":"cpModalOverlay"}]
+41:["$","div",null,{"className":"cp-modal-box","children":["$","div",null,{"className":"donation-form","id":"donation","children":[["$","input",null,{"type":"text","id":"wv-honey","name":"website_url","defaultValue":"","tabIndex":"-1","autoComplete":"off","style":{"position":"absolute","left":"-9999px","width":"1px","height":"1px","opacity":0,"pointerEvents":"none"},"aria-hidden":"true"}],["$","div",null,{"id":"step1","className":"step","children":[["$","div",null,{"className":"cpv-head","children":[["$","div",null,{"className":"cpv-head__lead","children":[["$","span",null,{"className":"cpv-emblema","children":["$","svg",null,{"width":"22","height":"22","viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"}]}]}],["$","h2",null,{"id":"cpModalTitle","className":"cpv-titulo","children":"Qual valor deseja doar?"}]]}],["$","button",null,{"type":"button","className":"cpv-fechar","id":"cpModalClose","data-modal-close":true,"aria-label":"Fechar","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M18 6 6 18"}],["$","path",null,{"d":"m6 6 12 12"}]]}]}]]}],["$","div",null,{"className":"cpv-corpo","children":[["$","div",null,{"className":"cpv-abas","role":"tablist","aria-label":"Frequência da doação","children":[["$","button",null,{"type":"button","role":"tab","className":"cpv-aba","data-freq":"unica","aria-selected":"true","children":"Doação Única"}],["$","button",null,{"type":"button","role":"tab","className":"cpv-aba","data-freq":"mensal","aria-selected":"false","children":"Doação Mensal"}]]}],["$","p",null,{"className":"cpv-aba cpv-faixa","children":"Doação Mensal"}],["$","div",null,{"className":"amount-options so-unica","children":[["$","button","20",{"type":"button","className":"cpv-valor","data-amount":20,"children":[false,"R$ 20"]}],["$","button","30",{"type":"button","className":"cpv-valor","data-amount":30,"children":[["$","span",null,{"className":"cpv-selo","children":"Mais escolhido"}],"R$ 30"]}],["$","button","50",{"type":"button","className":"cpv-valor","data-amount":50,"children":[false,"R$ 50"]}],["$","button","100",{"type":"button","className":"cpv-valor","data-amount":100,"children":[false,"R$ 100"]}],["$","button","150",{"type":"button","className":"cpv-valor","data-amount":150,"children":[false,"R$ 150"]}],["$","button","200",{"type":"button","className":"cpv-valor","data-amount":200,"children":[false,"R$ 200"]}],["$","button","250",{"type":"button","className":"cpv-valor","data-amount":250,"children":[false,"R$ 250"]}],["$","button","500",{"type":"button","className":"cpv-valor","data-amount":500,"children":[false,"R$ 500"]}],["$","button","1000",{"type":"button","className":"cpv-valor","data-amount":1000,"children":[false,"R$ 1.000"]}]]}],["$","div",null,{"className":"amount-options so-mensal","children":[["$","button","15",{"type":"button","className":"cpv-valor","data-amount":15,"children":[false,"R$ 15"]}],["$","button","30",{"type":"button","className":"cpv-valor","data-amount":30,"children":[["$","span",null,{"className":"cpv-selo","children":"Mais escolhido"}],"R$ 30"]}],["$","button","35",{"type":"button","className":"cpv-valor","data-amount":35,"children":[false,"R$ 35"]}],["$","button","50",{"type":"button","className":"cpv-valor","data-amount":50,"children":[false,"R$ 50"]}],["$","button","65",{"type":"button","className":"cpv-valor","data-amount":65,"children":[false,"R$ 65"]}],["$","button","80",{"type":"button","className":"cpv-valor","data-amount":80,"children":[false,"R$ 80"]}],["$","button","120",{"type":"button","className":"cpv-valor","data-amount":120,"children":[false,"R$ 120"]}],["$","button","300",{"type":"button","className":"cpv-valor","data-amount":300,"children":[false,"R$ 300"]}],["$","button","500",{"type":"button","className":"cpv-valor","data-amount":500,"children":[false,"R$ 500"]}]]}],["$","label",null,{"className":"cpv-livre","htmlFor":"donation-amount","children":["Ou o que o seu coração mandar ❤️:",["$","span",null,{"className":"currency-input-wrapper","children":[["$","span",null,{"className":"prefix","children":"R$"}],["$","input",null,{"type":"text","id":"donation-amount","placeholder":"Valor livre","inputMode":"decimal","autoComplete":"off"}]]}],["$","span",null,{"className":"error-message","id":"err-amount"}]]}]]}],["$","div",null,{"className":"cpv-rodape","children":[["$","button",null,{"type":"button","className":"cpv-continuar","id":"btn-go-step2","disabled":true,"children":["Continuar",["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$L4d","$L4e"]}]]}],"$L4f","$L50"]}]]}],"$L51","$L52","$L53"]}]}]
+46:["$","rect",null,{"x":"3","y":"5","width":"18","height":"14","rx":"2"}]
+47:["$","path",null,{"d":"m3 7 9 6 9-6"}]
+48:["$","a",null,{"className":"cj-canal is-largo","href":"https://www.google.com/maps/search/?api=1&query=Rua+das+Acacias,+1234,+Bairro+Novo+Horizonte,+Santa+Luzia+MG","target":"_blank","rel":"noopener","children":[["$","span",null,{"className":"is-tipo","children":[["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"}],["$","circle",null,{"cx":"12","cy":"10","r":"2.5"}]]}],"Endereço"]}],["$","address",null,{"className":"is-valor","children":["Rua das Acácias, 1234",["$","br",null,{}],"Bairro Novo Horizonte, Santa Luzia – MG"," · ","33040-999"]}],["$","span",null,{"className":"is-acao","children":"Ver localização"}]]}]
+49:["$","strong",null,{"children":["$","$L45",null,{"campo":"whatsappDisplay"}]}]
+4a:["$","$L3b",null,{"campos":["email"],"sem":["whatsappDisplay"],"children":["Entre em contato pelo e-mail ",["$","strong",null,{"children":["$","$L45",null,{"campo":"email"}]}],"."]}]
+4b:["$","$L3b",null,{"sem":["whatsappDisplay","email"],"children":"Entre em contato com a organização."}]
+4c:["$","$L3b",null,{"campos":["whatsappHref"],"children":["$","div",null,{"className":"cj-faq-ajuda","children":[["$","p",null,{"children":"Não achou o que procurava?"}],["$","$L3c",null,{"campo":"whatsappHref","className":"cj-btn cj-btn-whatsapp","target":"_blank","rel":"noopener","children":[["$","svg",null,{"width":21,"height":21,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":false,"children":["$","path",null,{"d":"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.65-1.24-1.46-1.38-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.24.25-.41.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"}]}],"Falar no WhatsApp"]}]]}]}]
+4d:["$","path",null,{"d":"M5 12h14"}]
+4e:["$","path",null,{"d":"m13 5 7 7-7 7"}]
+4f:["$","p",null,{"className":"cpv-seguro","children":[["$","span",null,{"className":"ponto","aria-hidden":"true"}],"Pagamento 100% seguro e verificado"]}]
+50:["$","p",null,{"className":"cpv-cancele so-mensal","children":"Cancele quando quiser, sem burocracia."}]
+51:["$","div",null,{"id":"step2","className":"step hidden","children":[["$","header",null,{"className":"ck-head","children":[["$","button",null,{"type":"button","className":"ck-voltar back-arrow","data-back":"1","aria-label":"Voltar","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M19 12H5"}],["$","path",null,{"d":"m12 19-7-7 7-7"}]]}],"Voltar"]}],["$","h2",null,{"className":"ck-titulo","children":"Complete seus dados"}],["$","button",null,{"type":"button","className":"ck-fechar","data-modal-close":true,"aria-label":"Fechar","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M18 6 6 18"}],["$","path",null,{"d":"m6 6 12 12"}]]}]}]]}],["$","div",null,{"className":"ck-corpo","children":["$","div",null,{"className":"ck-form","children":[["$","label",null,{"className":"ck-campo","htmlFor":"donor-name","children":[["$","span",null,{"className":"ck-rotulo","children":"Nome"}],["$","input",null,{"type":"text","id":"donor-name","placeholder":"Seu nome completo","autoComplete":"name"}],["$","span",null,{"className":"error-message","id":"err-name"}]]}],["$","label",null,{"className":"ck-marcar so-unica","htmlFor":"anon-toggle","children":[["$","input",null,{"type":"checkbox","id":"anon-toggle"}],["$","span",null,{"children":"Quero doar anonimamente"}]]}],["$","label",null,{"className":"ck-campo","htmlFor":"donor-phone","children":[["$","span",null,{"className":"ck-rotulo","children":["WhatsApp ",["$","span",null,{"className":"optional","children":"(opcional)"}]]}],["$","input",null,{"type":"tel","id":"donor-phone","placeholder":"(00) 00000-0000","inputMode":"tel","autoComplete":"tel"}],["$","span",null,{"className":"error-message","id":"err-phone"}]]}],["$","label",null,{"className":"ck-campo so-mensal","htmlFor":"donor-cpf","children":[["$","span",null,{"className":"ck-rotulo","children":"CPF"}],["$","input",null,{"type":"text","id":"donor-cpf","placeholder":"000.000.000-00","inputMode":"numeric","autoComplete":"off","maxLength":14,"aria-describedby":"cpf-ajuda"}],["$","span",null,{"className":"ck-ajuda","id":"cpf-ajuda","children":"O seu banco exige para autorizar a doação mensal."}],["$","span",null,{"className":"error-message","id":"err-cpf"}]]}],["$","div",null,{"className":"ck-campo so-mensal so-woovi","children":[["$","div",null,{"className":"ck-linha","children":[["$","label",null,{"className":"ck-campo ck-campo--cep","htmlFor":"donor-cep","children":[["$","span",null,{"className":"ck-rotulo","children":"CEP"}],["$","input",null,{"type":"text","id":"donor-cep","placeholder":"00000-000","inputMode":"numeric","autoComplete":"postal-code","maxLength":9,"aria-describedby":"cep-ajuda"}]]}],["$","label",null,{"className":"ck-campo ck-campo--numero","htmlFor":"donor-numero","children":[["$","span",null,{"className":"ck-rotulo","children":["Número ",["$","span",null,{"className":"optional","children":"(opc.)"}]]}],["$","input",null,{"type":"text","id":"donor-numero","placeholder":"123","inputMode":"numeric","autoComplete":"off","maxLength":20}]]}]]}],["$","span",null,{"className":"ck-ajuda","id":"cep-ajuda","children":"O seu banco exige o endereço para autorizar a doação mensal."}],["$","span",null,{"className":"error-message","id":"err-cep"}]]}],["$","label",null,{"className":"ck-taxa","htmlFor":"tip-toggle","children":[["$","span",null,{"className":"ck-taxa__topo","children":[["$","span",null,{"className":"ck-taxa__emblema","aria-hidden":"true","children":["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":["$","path",null,{"d":"M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"}]}]}],["$","span",null,{"className":"ck-taxa__textos","children":[["$","span",null,{"className":"ck-taxa__titulo","children":"Ajude com os custos da sua doação"}],["$","span",null,{"className":"ck-taxa__texto","children":"Cubra os custos de R$ 4,99 do pix e garanta que sua doação chegue completa à Estrela."}]]}]]}],["$","span",null,{"className":"ck-taxa__marcar","children":[["$","input",null,{"type":"checkbox","id":"tip-toggle","defaultChecked":true}],"Cobrir a taxa ",["$","span",null,{"className":"ck-taxa__valor","children":"(+ R$ 4,99)"}]]}]]}],["$","input",null,{"type":"hidden","id":"donation-method","defaultValue":"pix"}]]}]}],"$L54"]}]
+52:["$","div",null,{"id":"stepPix","className":"step hidden","children":[["$","header",null,{"className":"ck-head","children":[["$","button",null,{"type":"button","className":"ck-voltar back-arrow","data-back":"2","aria-label":"Voltar","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M19 12H5"}],["$","path",null,{"d":"m12 19-7-7 7-7"}]]}]}],["$","h2",null,{"className":"ck-titulo","id":"pixTitle","children":[["$","svg",null,{"width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"className":"ck-titulo__ok","children":["$","path",null,{"d":"m5 13 4 4L19 7"}]}],["$","span",null,{"id":"pixTitleText","children":"Pix gerado com sucesso!"}]]}],["$","button",null,{"type":"button","className":"ck-fechar","data-modal-close":true,"aria-label":"Fechar","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M18 6 6 18"}],["$","path",null,{"d":"m6 6 12 12"}]]}]}]]}],["$","div",null,{"className":"ck-corpo","children":[["$","div",null,{"className":"ck-gerando","role":"status","aria-live":"polite","children":[["$","span",null,{"className":"ck-spinner","aria-hidden":"true"}],["$","p",null,{"className":"ck-gerando__titulo","children":"Gerando seu QR Code Pix"}],["$","p",null,{"className":"ck-gerando__texto","children":"Preparando o pagamento da sua doação…"}]]}],["$","div",null,{"id":"pixErroBox","className":"pix-erro","role":"alert","children":[["$","span",null,{"className":"pix-erro__icone","aria-hidden":"true","children":["$","svg",null,{"width":26,"height":26,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M18 6 6 18"}],["$","path",null,{"d":"m6 6 12 12"}]]}]}],["$","p",null,{"className":"pix-erro__titulo","children":"Não foi possível gerar o Pix"}],["$","p",null,{"className":"pix-erro__msg","id":"pixErroMsg"}],["$","button",null,{"type":"button","id":"pixErroRetry","className":"ck-pilula","children":"Tentar de novo"}],["$","div",null,{"className":"pix-erro__chave","children":[["$","span",null,{"className":"ck-mini","children":["Ou doe agora pela chave Pix (","E-mail",")"]}],["$","strong",null,{"id":"pixErroKey","children":"doarlarestreladomar@gmail.com"}],["$","span",null,{"className":"pix-erro__recebedor","children":["Recebedor: ","Rede Amigo Animal"]}]]}],["$","button",null,{"type":"button","id":"pixErroCopy","className":"ck-copiar","children":"Copiar chave Pix"}]]}],["$","div",null,{"className":"ck-pilha","children":[["$","dl",null,{"className":"ck-cartao ck-resumo","id":"pixResumo","children":[["$","div",null,{"className":"ck-resumo__linha","children":[["$","dt",null,{"children":"Valor doado"}],["$","dd",null,{"className":"ck-resumo__doado","id":"pixResumoDoado"}]]}],["$","div",null,{"className":"ck-resumo__linha ck-resumo__taxa so-taxa","children":[["$","dt",null,{"children":["Taxa abatida",["$","button",null,{"type":"button","className":"ck-ajuda-taxa","id":"pixTaxaAjuda","aria-expanded":"false","aria-controls":"pixTaxaExplica","aria-label":"O que é a taxa abatida","children":"?"}]]}],["$","dd",null,{"id":"pixResumoTaxa"}]]}],["$","p",null,{"className":"ck-explica so-taxa hidden","id":"pixTaxaExplica","children":["Essa é a taxa de processamento do pix que o ","Lar de Animais Estrela do Mar"," pagaria para receber sua doação. Ao manter marcado, o valor chega inteiro pra ajudar a salvar mais vidas!"]}],["$","div",null,{"className":"ck-resumo__linha ck-resumo__total so-taxa","children":[["$","dt",null,{"children":"Valor total"}],["$","dd",null,{"id":"pixResumoTotal"}]]}]]}],["$","div",null,{"className":"pix-mensal-aviso so-mensal","children":[["$","p",null,{"className":"pix-mensal-aviso__titulo","children":"Um QR só, duas coisas"}],["$","p",null,{"className":"pix-mensal-aviso__texto","children":["Ele paga ",["$","strong",null,{"children":[["$","span",null,{"className":"js-rec-valor","children":"o valor"}]," agora"]}]," e autoriza a mesma cobrança todo mês, ",["$","strong",null,{"className":"js-rec-data","children":"a partir do mês que vem"}],". Seu banco vai pedir essa confirmação - e você cancela quando quiser, por lá mesmo."]}]]}],["$","section",null,{"className":"ck-cartao","children":["$L55","$L56","$L57","$L58"]}],"$L59","$L5a","$L5b"]}],"$L5c"]}]]}]
+53:["$","div",null,{"id":"stepThanks","className":"step hidden","children":[["$","header",null,{"className":"ck-head","children":[["$","span",null,{"className":"ck-espaco","aria-hidden":"true"}],["$","h2",null,{"className":"ck-titulo","children":"Pagamento confirmado"}],["$","button",null,{"type":"button","className":"ck-fechar","data-modal-close":true,"aria-label":"Fechar","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M18 6 6 18"}],["$","path",null,{"d":"m6 6 12 12"}]]}]}]]}],["$","div",null,{"className":"ck-corpo","children":["$","div",null,{"className":"ck-pago","role":"status","aria-live":"polite","children":[["$","span",null,{"className":"ck-pago__icone","aria-hidden":"true","children":["$","svg",null,{"width":34,"height":34,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"className":"$undefined","children":["$","path",null,{"d":"m5 13 4 4L19 7"}]}]}],["$","p",null,{"className":"ck-pago__titulo","children":[["$","span",null,{"className":"so-unica","children":"Pagamento confirmado!"}],["$","span",null,{"className":"so-mensal","children":"Doação mensal ativada!"}]]}],["$","p",null,{"className":"ck-pago__texto","children":["Sua doação de ",["$","strong",null,{"className":"js-pago-total","children":"R$ 0"}]," já está a caminho de quem precisa. Obrigado de verdade."]}],["$","p",null,{"className":"ck-pago__nota so-mensal","children":["As próximas cobranças saem sozinhas ",["$","strong",null,{"className":"js-rec-data","children":"a partir do mês que vem"}],". Você pode cancelar quando quiser, no app do seu banco, em Pix › Pix Automático."]}],["$","$L3b",null,{"campos":["whatsappHref"],"children":[["$","p",null,{"className":"ck-pago__duvida","children":"Ficou com alguma dúvida? Nos chame no WhatsApp!"}],["$","$L3c",null,{"campo":"whatsappHref","className":"ck-whatsapp","id":"btn-wa-contact","target":"_blank","rel":"noopener noreferrer","children":[["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.65-1.24-1.46-1.38-1.71-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.24.25-.41.09-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"}]}],"Fale conosco"]}]]}],["$","button",null,{"className":"ck-nova","type":"button","id":"btn-new-donation","children":"Fazer nova doação"}]]}]}]]}]
+54:["$","div",null,{"className":"ck-rodape","children":[["$","div",null,{"id":"sendDonation","children":["$","button",null,{"id":"donationPix","className":"btn-doar ck-gerar","type":"button","children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 16 16","fill":"currentColor","aria-hidden":"true","focusable":"false","children":[["$","path",null,{"d":"M11.917 11.71a2.046 2.046 0 0 1-1.454-.602l-2.1-2.1a.4.4 0 0 0-.551 0l-2.108 2.108a2.044 2.044 0 0 1-1.454.602h-.414l2.66 2.66c.83.83 2.177.83 3.007 0l2.667-2.668h-.253zM4.25 4.282c.55 0 1.066.214 1.454.602l2.108 2.108a.39.39 0 0 0 .552 0l2.1-2.1a2.044 2.044 0 0 1 1.453-.602h.253L9.503 1.623a2.127 2.127 0 0 0-3.007 0l-2.66 2.66h.414z"}],["$","path",null,{"d":"m14.377 6.496-1.612-1.612a.307.307 0 0 1-.114.023h-.733c-.379 0-.75.154-1.017.422l-2.1 2.1a1.005 1.005 0 0 1-1.425 0L5.268 5.32a1.448 1.448 0 0 0-1.018-.422h-.9a.306.306 0 0 1-.109-.021L1.623 6.496c-.83.83-.83 2.177 0 3.008l1.618 1.618a.305.305 0 0 1 .108-.022h.901c.38 0 .75-.153 1.018-.421L7.375 8.57a1.034 1.034 0 0 1 1.426 0l2.1 2.1c.267.268.638.421 1.017.421h.733c.04 0 .079.01.114.024l1.612-1.612c.83-.83.83-2.178 0-3.008z"}]]}],"Gerar Pix agora"]}]}],["$","div",null,{"className":"error-message","id":"err-donation-method"}],["$","p",null,{"className":"ck-seguro","children":[["$","span",null,{"className":"ponto","aria-hidden":"true"}],"Pagamento 100% seguro e verificado"]}]]}]
+55:["$","p",null,{"className":"ck-cartao__titulo","children":[["$","span",null,{"aria-hidden":"true","className":"ck-cartao__emblema ck-cartao__emblema--action","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"className":"$undefined","children":[["$","rect",null,{"x":"9","y":"9","width":"12","height":"12","rx":"2"}],["$","path",null,{"d":"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"}]]}]}],["$","span",null,{"children":"Copie o código Pix"}]]}]
+56:["$","div",null,{"className":"pix-copia-box","id":"pixCopiaBox","role":"button","tabIndex":"0","aria-label":"Copiar código Pix","children":[["$","span",null,{"className":"ck-mini","children":"Pix copia e cola"}],["$","p",null,{"className":"pix-code-preview","id":"pixCodePreview"}]]}]
+57:["$","button",null,{"type":"button","id":"copyPixCodeBtn","className":"ck-copiar","disabled":true,"children":[["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"className":"ck-copiar__icone","children":[["$","rect",null,{"x":"9","y":"9","width":"12","height":"12","rx":"2"}],["$","path",null,{"d":"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"}]]}],["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"className":"ck-copiar__ok","children":["$","path",null,{"d":"m5 13 4 4L19 7"}]}],["$","span",null,{"className":"ck-copiar__rotulo","children":"Copiar código Pix"}]]}]
+58:["$","p",null,{"className":"ck-aguarda","aria-live":"polite","children":[["$","span",null,{"className":"ck-ping","aria-hidden":"true"}],"Esta tela avisa sozinha quando o pagamento for realizado."]}]
+59:["$","section",null,{"className":"ck-cartao","children":[["$","p",null,{"className":"ck-cartao__titulo","children":[["$","span",null,{"aria-hidden":"true","className":"ck-cartao__emblema ck-cartao__emblema--action","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","rect",null,{"x":"2.8","y":"4","width":"18.4","height":"12.5","rx":"2"}],["$","path",null,{"d":"M9 20.5h6"}],["$","path",null,{"d":"M12 16.5v4"}]]}]}],["$","span",null,{"children":"Finalize no seu banco"}]]}],["$","ol",null,{"className":"pix-steps","children":[["$","li",null,{"className":"pix-step","children":[["$","span",null,{"className":"pix-step__num","aria-hidden":"true","children":"1"}],["$","span",null,{"className":"pix-step__textos","children":[["$","span",null,{"className":"ck-mini","children":"Passo 1"}],["$","span",null,{"className":"pix-step__texto","children":["Abra o app ou site do seu ",["$","strong",null,{"children":"banco"}]]}]]}]]}],["$","li",null,{"className":"pix-step","children":[["$","span",null,{"className":"pix-step__num","aria-hidden":"true","children":"2"}],["$","span",null,{"className":"pix-step__textos","children":[["$","span",null,{"className":"ck-mini","children":"Passo 2"}],["$","span",null,{"className":"pix-step__texto","children":["Vá em ",["$","strong",null,{"children":"Pix → Pagar → Colar chave"}]," e cole o código"]}]]}]]}],["$","li",null,{"className":"pix-step","children":[["$","span",null,{"className":"pix-step__num","aria-hidden":"true","children":"3"}],["$","span",null,{"className":"pix-step__textos","children":[["$","span",null,{"className":"ck-mini","children":"Passo 3"}],["$","span",null,{"className":"pix-step__texto","children":["Confirme o recebedor ",["$","strong",null,{"children":"Rede Amigo Animal"}],["$","span",null,{"className":"so-unica","children":" e finalize a transferência"}],["$","span",null,{"className":"so-mensal","children":[", autorize a ",["$","strong",null,{"children":"cobrança mensal"}]," e finalize"]}]]}]]}]]}]]}]]}]
+5a:["$","section",null,{"className":"ck-cartao ck-qr","children":[["$","p",null,{"className":"ck-cartao__titulo","children":[["$","span",null,{"aria-hidden":"true","className":"ck-cartao__emblema ck-cartao__emblema--highlight","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","rect",null,{"x":"3","y":"3","width":"7","height":"7","rx":"1.5"}],["$","rect",null,{"x":"14","y":"3","width":"7","height":"7","rx":"1.5"}],["$","rect",null,{"x":"3","y":"14","width":"7","height":"7","rx":"1.5"}],["$","path",null,{"d":"M14 14h3v3h-3z"}],["$","path",null,{"d":"M20.5 14v.01M20.5 20.5v.01M17 20.5v.01"}]]}]}],["$","span",null,{"children":"Ou escaneie o QR Code"}]]}],["$","p",null,{"className":"ck-qr__texto","children":"Use a câmera do celular para escanear e pagar diretamente"}],["$","div",null,{"className":"pix-qr-card","children":[["$","div",null,{"id":"pixQrLoader","className":"qr-loader","aria-hidden":"true"}],["$","img",null,{"decoding":"async","id":"pixQRCodeImage","className":"hidden","alt":"QR Code Pix da sua doação","width":"200","height":"200"}]]}],["$","p",null,{"className":"small-text","id":"pixStatusMsg"}]]}]
+5b:["$","div",null,{"className":"pix-secure-badge","children":[["$","span",null,{"className":"pix-secure-badge__icon","aria-hidden":"true","children":["$","svg",null,{"width":18,"height":18,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","path",null,{"d":"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"}],["$","path",null,{"d":"m9 12 2 2 4-4"}]]}]}],["$","span",null,{"className":"pix-secure-badge__text","children":[["$","strong",null,{"children":"Pagamento 100% seguro"}],["$","span",null,{"children":["Verificado pela ","Rede Amigo Animal"]}]]}],["$","span",null,{"className":"pix-secure-badge__pill","children":[["$","svg",null,{"width":14,"height":14,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"focusable":false,"children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"id":"pixValidade","children":"24h"}]]}]]}]
+5c:["$","textarea",null,{"id":"pixCopyCode","className":"hidden","readOnly":true,"aria-hidden":"true","tabIndex":"-1"}]

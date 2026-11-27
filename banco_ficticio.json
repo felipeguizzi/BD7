@@ -1,0 +1,392 @@
+{
+  "_aviso": "Todos os dados abaixo são fictícios, criados para demonstração local.",
+  "entidade": {
+    "nome_fantasia": "Lar Estrela do Mar",
+    "razao_social": "SOS Estrela do Mar",
+    "cnpj": "11.222.333/0001-81",
+    "mantenedora": "Rede Amigo Animal",
+    "cnpj_mantenedora": "44.555.666/0001-81",
+    "email": "contato@redeamigoanimal.org",
+    "chave_pix": "doarlarestreladomar@gmail.com",
+    "telefone": "(31) 98877-6655",
+    "endereco": {
+      "logradouro": "Rua das Acácias, 1234",
+      "bairro": "Bairro Novo Horizonte",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "cep": "33040-999"
+    }
+  },
+  "campanha": {
+    "nome": "Lar Estrela do Mar",
+    "animais_atendidos": 186,
+    "animais_dependentes": 180,
+    "moeda": "BRL",
+    "meta_centavos": 50000000
+  },
+  "pagamentos": {
+    "gateway_unico": "infopago",
+    "gateway_mensal": "infopago",
+    "perfis": {
+      "infopago": "rede-amigo-animal-estrela-do-mar",
+      "woovi": "rede_amigo_animal",
+      "ipag": "rede_amigo_animal"
+    },
+    "campanha_slug": "estrela-do-mar",
+    "funil": "luiza"
+  },
+  "doadores": [
+    {
+      "id": "D001",
+      "nome": "Ana Paula Ribeiro",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "frequencia": "única"
+    },
+    {
+      "id": "D002",
+      "nome": "Bruno Theodoro Lima",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "D003",
+      "nome": "Camila Ferreira Souza",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "frequencia": "única"
+    },
+    {
+      "id": "D004",
+      "nome": "Diego Almeida Costa",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "D005",
+      "nome": "Elisa Martins Gomes",
+      "cidade": "Juiz de Fora",
+      "uf": "MG",
+      "frequencia": "única"
+    },
+    {
+      "id": "D006",
+      "nome": "Felipe Andrade Nunes",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "frequencia": "única"
+    },
+    {
+      "id": "D007",
+      "nome": "Gabriela Rocha Moraes",
+      "cidade": "Vespasiano",
+      "uf": "MG",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "D008",
+      "nome": "Helena Barbosa Dias",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "frequencia": "única"
+    },
+    {
+      "id": "D009",
+      "nome": "Igor Cavalcanti Melo",
+      "cidade": "Recife",
+      "uf": "PE",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "D010",
+      "nome": "Juliana Prado Reis",
+      "cidade": "Betim",
+      "uf": "MG",
+      "frequencia": "única"
+    },
+    {
+      "id": "D011",
+      "nome": "Marcelo Faria Cardoso",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "frequencia": "única"
+    },
+    {
+      "id": "D012",
+      "nome": "Renata Queiroz Aguiar",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "frequencia": "mensal"
+    }
+  ],
+  "doacoes": [
+    {
+      "id": "DO001",
+      "doador_id": "D001",
+      "doador": "Ana Paula Ribeiro",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "valor_centavos": 3000,
+      "valor": "R$ 30,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-03T09:14:00-03:00"
+    },
+    {
+      "id": "DO002",
+      "doador_id": "D002",
+      "doador": "Bruno Theodoro Lima",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "valor_centavos": 5000,
+      "valor": "R$ 50,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-05T18:42:00-03:00"
+    },
+    {
+      "id": "DO003",
+      "doador_id": "D003",
+      "doador": "Camila Ferreira Souza",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "valor_centavos": 2000,
+      "valor": "R$ 20,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-08T11:07:00-03:00"
+    },
+    {
+      "id": "DO004",
+      "doador_id": "D004",
+      "doador": "Diego Almeida Costa",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "valor_centavos": 10000,
+      "valor": "R$ 100,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-11T20:31:00-03:00"
+    },
+    {
+      "id": "DO005",
+      "doador_id": "D005",
+      "doador": "Elisa Martins Gomes",
+      "cidade": "Juiz de Fora",
+      "uf": "MG",
+      "valor_centavos": 4999,
+      "valor": "R$ 49,99",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-14T14:55:00-03:00"
+    },
+    {
+      "id": "DO006",
+      "doador_id": "D006",
+      "doador": "Felipe Andrade Nunes",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "valor_centavos": 15000,
+      "valor": "R$ 150,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-17T08:23:00-03:00"
+    },
+    {
+      "id": "DO007",
+      "doador_id": "D007",
+      "doador": "Gabriela Rocha Moraes",
+      "cidade": "Vespasiano",
+      "uf": "MG",
+      "valor_centavos": 3000,
+      "valor": "R$ 30,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-19T16:10:00-03:00"
+    },
+    {
+      "id": "DO008",
+      "doador_id": "D008",
+      "doador": "Helena Barbosa Dias",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "valor_centavos": 8000,
+      "valor": "R$ 80,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-22T10:04:00-03:00"
+    },
+    {
+      "id": "DO009",
+      "doador_id": "D009",
+      "doador": "Igor Cavalcanti Melo",
+      "cidade": "Recife",
+      "uf": "PE",
+      "valor_centavos": 5000,
+      "valor": "R$ 50,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-24T19:38:00-03:00"
+    },
+    {
+      "id": "DO010",
+      "doador_id": "D010",
+      "doador": "Juliana Prado Reis",
+      "cidade": "Betim",
+      "uf": "MG",
+      "valor_centavos": 2500,
+      "valor": "R$ 25,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-27T12:47:00-03:00"
+    },
+    {
+      "id": "DO011",
+      "doador_id": "D011",
+      "doador": "Marcelo Faria Cardoso",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "valor_centavos": 12000,
+      "valor": "R$ 120,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-07-29T07:59:00-03:00"
+    },
+    {
+      "id": "DO012",
+      "doador_id": "D012",
+      "doador": "Renata Queiroz Aguiar",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "valor_centavos": 3000,
+      "valor": "R$ 30,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-01T17:26:00-03:00"
+    },
+    {
+      "id": "DO013",
+      "doador_id": "D002",
+      "doador": "Bruno Theodoro Lima",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "valor_centavos": 5000,
+      "valor": "R$ 50,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-05T18:42:00-03:00"
+    },
+    {
+      "id": "DO014",
+      "doador_id": "D001",
+      "doador": "Ana Paula Ribeiro",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "valor_centavos": 5000,
+      "valor": "R$ 50,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-09T13:18:00-03:00"
+    },
+    {
+      "id": "DO015",
+      "doador_id": "D004",
+      "doador": "Diego Almeida Costa",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "valor_centavos": 10000,
+      "valor": "R$ 100,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-11T20:31:00-03:00"
+    },
+    {
+      "id": "DO016",
+      "doador_id": "D003",
+      "doador": "Camila Ferreira Souza",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "valor_centavos": 3500,
+      "valor": "R$ 35,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-14T09:52:00-03:00"
+    },
+    {
+      "id": "DO017",
+      "doador_id": "D007",
+      "doador": "Gabriela Rocha Moraes",
+      "cidade": "Vespasiano",
+      "uf": "MG",
+      "valor_centavos": 3000,
+      "valor": "R$ 30,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-19T16:10:00-03:00"
+    },
+    {
+      "id": "DO018",
+      "doador_id": "D005",
+      "doador": "Elisa Martins Gomes",
+      "cidade": "Juiz de Fora",
+      "uf": "MG",
+      "valor_centavos": 7500,
+      "valor": "R$ 75,00",
+      "frequencia": "única",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-21T15:05:00-03:00"
+    },
+    {
+      "id": "DO019",
+      "doador_id": "D009",
+      "doador": "Igor Cavalcanti Melo",
+      "cidade": "Recife",
+      "uf": "PE",
+      "valor_centavos": 5000,
+      "valor": "R$ 50,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-08-24T19:38:00-03:00"
+    },
+    {
+      "id": "DO020",
+      "doador_id": "D012",
+      "doador": "Renata Queiroz Aguiar",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "valor_centavos": 3000,
+      "valor": "R$ 30,00",
+      "frequencia": "mensal",
+      "metodo": "PIX",
+      "status": "Concluída",
+      "data": "2026-09-01T17:26:00-03:00"
+    }
+  ],
+  "resumo": {
+    "total_doadores": 12,
+    "total_doacoes": 20,
+    "total_centavos": 115499,
+    "total": "R$ 1.154,99"
+  }
+}

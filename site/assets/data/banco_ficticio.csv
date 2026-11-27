@@ -1,0 +1,21 @@
+id,doador_id,doador,cidade,uf,valor_centavos,valor,frequencia,metodo,status,data
+DO001,D001,Ana Paula Ribeiro,Belo Horizonte,MG,3000,"R$ 30,00",única,PIX,Concluída,2026-07-03T09:14:00-03:00
+DO002,D002,Bruno Theodoro Lima,Santa Luzia,MG,5000,"R$ 50,00",mensal,PIX,Concluída,2026-07-05T18:42:00-03:00
+DO003,D003,Camila Ferreira Souza,Contagem,MG,2000,"R$ 20,00",única,PIX,Concluída,2026-07-08T11:07:00-03:00
+DO004,D004,Diego Almeida Costa,São Paulo,SP,10000,"R$ 100,00",mensal,PIX,Concluída,2026-07-11T20:31:00-03:00
+DO005,D005,Elisa Martins Gomes,Juiz de Fora,MG,4999,"R$ 49,99",única,PIX,Concluída,2026-07-14T14:55:00-03:00
+DO006,D006,Felipe Andrade Nunes,Rio de Janeiro,RJ,15000,"R$ 150,00",única,PIX,Concluída,2026-07-17T08:23:00-03:00
+DO007,D007,Gabriela Rocha Moraes,Vespasiano,MG,3000,"R$ 30,00",mensal,PIX,Concluída,2026-07-19T16:10:00-03:00
+DO008,D008,Helena Barbosa Dias,Curitiba,PR,8000,"R$ 80,00",única,PIX,Concluída,2026-07-22T10:04:00-03:00
+DO009,D009,Igor Cavalcanti Melo,Recife,PE,5000,"R$ 50,00",mensal,PIX,Concluída,2026-07-24T19:38:00-03:00
+DO010,D010,Juliana Prado Reis,Betim,MG,2500,"R$ 25,00",única,PIX,Concluída,2026-07-27T12:47:00-03:00
+DO011,D011,Marcelo Faria Cardoso,Campinas,SP,12000,"R$ 120,00",única,PIX,Concluída,2026-07-29T07:59:00-03:00
+DO012,D012,Renata Queiroz Aguiar,Santa Luzia,MG,3000,"R$ 30,00",mensal,PIX,Concluída,2026-08-01T17:26:00-03:00
+DO013,D002,Bruno Theodoro Lima,Santa Luzia,MG,5000,"R$ 50,00",mensal,PIX,Concluída,2026-08-05T18:42:00-03:00
+DO014,D001,Ana Paula Ribeiro,Belo Horizonte,MG,5000,"R$ 50,00",única,PIX,Concluída,2026-08-09T13:18:00-03:00
+DO015,D004,Diego Almeida Costa,São Paulo,SP,10000,"R$ 100,00",mensal,PIX,Concluída,2026-08-11T20:31:00-03:00
+DO016,D003,Camila Ferreira Souza,Contagem,MG,3500,"R$ 35,00",única,PIX,Concluída,2026-08-14T09:52:00-03:00
+DO017,D007,Gabriela Rocha Moraes,Vespasiano,MG,3000,"R$ 30,00",mensal,PIX,Concluída,2026-08-19T16:10:00-03:00
+DO018,D005,Elisa Martins Gomes,Juiz de Fora,MG,7500,"R$ 75,00",única,PIX,Concluída,2026-08-21T15:05:00-03:00
+DO019,D009,Igor Cavalcanti Melo,Recife,PE,5000,"R$ 50,00",mensal,PIX,Concluída,2026-08-24T19:38:00-03:00
+DO020,D012,Renata Queiroz Aguiar,Santa Luzia,MG,3000,"R$ 30,00",mensal,PIX,Concluída,2026-09-01T17:26:00-03:00

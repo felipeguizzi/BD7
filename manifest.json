@@ -1,0 +1,22 @@
+{
+  "origin": "https://doar.larjoanadarc.org",
+  "pages": [
+    "https://doar.larjoanadarc.org/",
+    "https://doar.larjoanadarc.org/?doar=mensal",
+    "https://doar.larjoanadarc.org/politica-de-doacao/",
+    "https://doar.larjoanadarc.org/politica-de-privacidade/",
+    "https://doar.larjoanadarc.org/termos-de-uso/"
+  ],
+  "files_downloaded": 120,
+  "total_bytes": 53244181,
+  "text_files": 39,
+  "url_mappings": 77,
+  "players_replaced": 0,
+  "next_scripts_removed": 0,
+  "video_mp4": "assets\\video\\hero.mp4",
+  "errors": [
+    "https://doar.larjoanadarc.org/smartplayer.js (HTTP 404)",
+    "https://doar.larjoanadarc.org/_next/ (HTTP 403)",
+    "https://track.lusapayments.com/api/wh/pixauto/bind (HTTP 404)"
+  ]
+}
