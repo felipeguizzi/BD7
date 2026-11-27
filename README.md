@@ -10,7 +10,7 @@ perfis dos gateways, slugs, números da campanha e registros de doadores).
 Deploy público: **https://lar-estrela-do-mar.netlify.app/** (publicado a cada push em `main`).
 
 1. Dê duplo clique em **`iniciar_localhost.bat`**.
-2. Acesse **http://127.0.0.1:8080/** no navegador.
+2. Acesse o endereço mostrado no terminal (normalmente **http://127.0.0.1:8080/**). Se a porta 8080 estiver ocupada por outro programa, o servidor escolhe automaticamente a próxima porta livre e a exibe.
 3. Para encerrar, pressione **Ctrl+C** na janela do terminal.
 
 Se preferir rodar manualmente:

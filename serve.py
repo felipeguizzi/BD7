@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Servidor local para o clone do site (http://127.0.0.1:8080)."""
+"""Servidor local para o clone do site (http://127.0.0.1:8080 por padrão)."""
+import socket
+import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -46,10 +48,24 @@ class Handler(SimpleHTTPRequestHandler):
         print("[%s] %s" % (self.address_string(), fmt % args), flush=True)
 
 
+def escolher_porta(preferida=8080):
+    """Usa a porta preferida; se ocupada, procura a próxima livre."""
+    candidatas = [preferida] + list(range(preferida + 1, preferida + 20))
+    for porta in candidatas:
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+            try:
+                s.bind(("127.0.0.1", porta))
+                return porta
+            except OSError:
+                continue
+    raise SystemExit("Nenhuma porta livre encontrada entre %d e %d." % (preferida, candidatas[-1]))
+
+
 def main():
-    port = 8080
-    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
-    print("Site local: http://127.0.0.1:%d/" % port, flush=True)
+    preferida = int(sys.argv[1]) if len(sys.argv) > 1 else 8080
+    porta = escolher_porta(preferida)
+    server = ThreadingHTTPServer(("127.0.0.1", porta), Handler)
+    print("Site local: http://127.0.0.1:%d/" % porta, flush=True)
     print("Pasta: %s" % SITE, flush=True)
     print("Ctrl+C para encerrar.", flush=True)
     try:
