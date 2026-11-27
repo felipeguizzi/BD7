@@ -7,6 +7,8 @@ perfis dos gateways, slugs, números da campanha e registros de doadores).
 
 ## Como abrir
 
+Deploy público: **https://lar-estrela-do-mar.netlify.app/** (publicado a cada push em `main`).
+
 1. Dê duplo clique em **`iniciar_localhost.bat`**.
 2. Acesse **http://127.0.0.1:8080/** no navegador.
 3. Para encerrar, pressione **Ctrl+C** na janela do terminal.
@@ -54,7 +56,7 @@ A homepage é gerada a partir do **DOM já renderizado** do site original (`capt
 
 O `netlify.toml` publica a pasta `site/` sem build. O Meta Pixel (`978982984961352`) é injetado em todas as páginas pelo `freeze.py`, incluindo as páginas legais e o fallback `<noscript>`.
 
-O token de acesso da Meta não é gravado no repositório. Configure-o no Netlify em **Site settings → Environment variables** com o nome `META_ACCESS_TOKEN` (o formato está em `.env.example`).
+O token de acesso da Meta não é gravado no repositório. Ele está configurado no Netlify em **Site settings → Environment variables** como `META_ACCESS_TOKEN`, do tipo secreto (o formato está em `.env.example`).
 
 ## Refazer o espelho
 
