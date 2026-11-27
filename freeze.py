@@ -83,6 +83,28 @@ CARROSSEL_SCRIPT = """<script id="ljCarrossel" data-legacy-inline="">
 })();
 </script>"""
 
+META_PIXEL = """<script id="ljMetaPixel" data-legacy-inline="">
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '978982984961352');
+fbq('track', 'PageView');
+</script>
+<noscript id="ljMetaPixelNoscript"><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=978982984961352&amp;ev=PageView&amp;noscript=1"></noscript>"""
+
+
+def inject_meta_pixel(html):
+    if 'id="ljMetaPixel"' in html:
+        return html
+    if "</body>" in html:
+        return html.replace("</body>", META_PIXEL + "</body>", 1)
+    return html + META_PIXEL
+
 
 def mark_reveals(html):
     """Sem o runtime do Next.js, reveal nunca recebe data-visible="true".
@@ -198,6 +220,7 @@ def freeze(html):
     html = html.replace(' data-nextjs-scroll-focus-boundary=""', "")
     html = mark_reveals(html)
     html = restore_dynamic_images(html)
+    html = inject_meta_pixel(html)
     return html, removed, players
 
 

@@ -47,6 +47,14 @@ A homepage é gerada a partir do **DOM já renderizado** do site original (`capt
 | `banco_ficticio.json` | Cópia do banco fictício na raiz do projeto |
 | `verify.py` | Valida links, mídia e garante que nenhum dado real sobrou no site |
 | `manifest.json` | Relatório com contagens, páginas e erros do crawl |
+| `netlify.toml` | Configuração de deploy estático no Netlify (publica `site/`) |
+| `.env.example` | Modelo da variável `META_ACCESS_TOKEN` (valor real não versionado) |
+
+## Netlify e Meta Pixel
+
+O `netlify.toml` publica a pasta `site/` sem build. O Meta Pixel (`978982984961352`) é injetado em todas as páginas pelo `freeze.py`, incluindo as páginas legais e o fallback `<noscript>`.
+
+O token de acesso da Meta não é gravado no repositório. Configure-o no Netlify em **Site settings → Environment variables** com o nome `META_ACCESS_TOKEN` (o formato está em `.env.example`).
 
 ## Refazer o espelho
 
